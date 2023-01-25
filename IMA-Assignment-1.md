@@ -7,7 +7,7 @@
 
 ### Questions
 
-### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-S23/tree/main/module00-intro)
+### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-S23/tree/main/module00-intro#assignment)
 
 ### Post your work
 * Your Name - [Assignment Title](url)
