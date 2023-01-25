@@ -4,6 +4,7 @@
 1. Accept the invite to the class google group mailing list. If you prefer a different e-mail, let me know.
 1. Join the Nature of Code discord (see email invite). 
 1. Add at least one question below!
+1. Post your link by Tuesday Night, Jan 30
 
 ### Questions
 
