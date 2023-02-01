@@ -18,4 +18,4 @@
 * Emily Hu - [Assignment 1](https://woolen-cod-e37.notion.site/Wk-1-Random-Walk-Assignment-589c6d97dd4a4374b359fc513117724d)
 * Robin Xie - [Assignment 1](https://wp.nyu.edu/robinxie/2023/01/31/nof_week1_random-walker/)
 * June Bee - [Assignment 1](https://quixotic-mandible-495.notion.site/NOC-1-A-Walk-in-Glitch-City-POV-computer-d2080bb5fd864ce7af71ba5afb0c4fdb)
-* Jack Ma - [Assignment 1](https://bramasole030206.notion.site/Pixel-Frenzy-ba98a23f98ed4786aac5e97a424cd0c7)
+* Jack Ma - [Assignment 1: Internet Walk POV of Computers](https://bramasole030206.notion.site/Pixel-Frenzy-ba98a23f98ed4786aac5e97a424cd0c7)
