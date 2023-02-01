@@ -27,4 +27,4 @@
 * Ruh - [Week 1:"Splash"](https://docs.google.com/document/d/1j_2ux9NlxSEJ5ItDfi08efKpYp3Uzq0U01_d-B1VjxI/edit?usp=sharing)
 * Carolina - [Out of the Blue](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-one)
 * Andie - [Indecisive Walker - the blog post is on the way](https://editor.p5js.org/Andie/sketches/v1Dm0VL6_)
-* Drew B - [Wheat Grower](https://wp.nyu.edu/drew/grow-your-own-wheat-field/)
+* Drew Brown - [Wheat Grower](https://wp.nyu.edu/drew/grow-your-own-wheat-field/)
