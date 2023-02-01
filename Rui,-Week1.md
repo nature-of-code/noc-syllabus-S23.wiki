@@ -1,1 +1,0 @@
-https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402
