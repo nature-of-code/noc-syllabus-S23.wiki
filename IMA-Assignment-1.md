@@ -16,3 +16,4 @@
 * Hershey Zhang - [Assignment 1](https://docs.google.com/document/d/1MsrMX18GTn3OZvHgJ8v5hdNc5c6S36nrAdKxOc5STYc/edit?usp=sharing)
 * Watson Tao - [Assignment 1](https://docs.google.com/document/d/12SlvbQOMtvjs5EdT-PZiRWoByZRsW6pF9lFTIn84nVM/edit)
 * Emily Hu - [Assignment 1](https://woolen-cod-e37.notion.site/Wk-1-Random-Walk-Assignment-589c6d97dd4a4374b359fc513117724d)
+* Robin Xie - [Assignment 1](https://wp.nyu.edu/robinxie/2023/01/31/nof_week1_random-walker/)
