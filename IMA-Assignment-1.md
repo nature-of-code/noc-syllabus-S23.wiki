@@ -20,3 +20,4 @@
 * June Bee - [Assignment 1: A Walk in Glitch City (POV computer)](https://quixotic-mandible-495.notion.site/NOC-1-A-Walk-in-Glitch-City-POV-computer-d2080bb5fd864ce7af71ba5afb0c4fdb)
 * Jack Ma - [Assignment 1: Pixel Frenzy](https://bramasole030206.notion.site/Pixel-Frenzy-ba98a23f98ed4786aac5e97a424cd0c7)
 * Cindy Liu - [Assignment 1](https://www.notion.so/HW1-Random-Walker-e2dfcf623aca4c25a86e91c9e9f7e241)
+* Kaitlyn Heard [Colorful Box Walk](https://docs.google.com/document/d/1O40bHnJBWCDwQNjAkrG8P1TVKecAxj8p5qHnSHsifJs/edit)
