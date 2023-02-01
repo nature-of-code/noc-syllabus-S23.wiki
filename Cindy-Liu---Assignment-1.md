@@ -1,1 +1,0 @@
-https://www.notion.so/HW1-Random-Walker-e2dfcf623aca4c25a86e91c9e9f7e241
