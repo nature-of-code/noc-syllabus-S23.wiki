@@ -11,4 +11,3 @@
 
 ### Post your work
 * Your Name - [Assignment Title](url)
-* Sasha Shcherbinina - [Assignment 1](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
