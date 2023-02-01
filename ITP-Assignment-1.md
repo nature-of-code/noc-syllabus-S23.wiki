@@ -11,3 +11,4 @@
 
 ### Post your work
 * Your Name - [Assignment Title](url)
+* Gracy - [Grid Generator](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week1/assignment.md)
