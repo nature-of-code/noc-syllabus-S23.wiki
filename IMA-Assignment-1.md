@@ -6,6 +6,7 @@
 1. Post your link by Tuesday night, Jan 31
 
 ### Questions
+* What's the best way to do a random walk for something that has a lot more than 4 possible directions?
 
 ### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-S23/tree/main/module00-intro#assignment)
 
