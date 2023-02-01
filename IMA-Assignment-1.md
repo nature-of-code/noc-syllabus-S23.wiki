@@ -24,3 +24,4 @@
 * Vivianne Chau - [Assignment 1](https://www.notion.so/Random-Walker-9f6ef7ea43374b27aa8e0ef7f6921f37)
 * Edward Zhou - [Assignment 1](https://docs.google.com/document/d/1-ynhcG4KJIEbJDta86g7NQZONtvZ0v9Li_RiUpddwlU/edit)
 * Chunyi Yang - [Assignment 1](https://wp.nyu.edu/chunyiy/2023/02/01/nature-of-code-week-1-random-walker/)
+* Ruh - [Week 1: "Splash"] (https://docs.google.com/document/d/1j_2ux9NlxSEJ5ItDfi08efKpYp3Uzq0U01_d-B1VjxI/edit?usp=sharing)
