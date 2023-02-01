@@ -13,5 +13,5 @@
 ### Post your work
 
 * Sasha Shcherbinina - [Assignment 1](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
-* Hershey Zhang - [Assignment 1](https://docs.google.com/document/d/1MsrMX18GTn3OZvHgJ8v5hdNc5c6S36nrAdKxOc5STYc/edit?usp=sharing)
+* Hershey Zhang - [Random Flow](https://docs.google.com/document/d/1MsrMX18GTn3OZvHgJ8v5hdNc5c6S36nrAdKxOc5STYc/edit?usp=sharing)
 * Carolina Herrera - [Out of the Blue](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-one)
