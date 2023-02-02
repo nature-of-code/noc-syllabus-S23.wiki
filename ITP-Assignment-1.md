@@ -21,7 +21,7 @@
 * Gracia - [Random_Walk_Watercolor](https://www.notion.so/The_Nature_of_Code_Week_1-596a639b167a4b78b3eec8cd275f7bf0)
 * Bei - [Random_Walk](https://beihu.notion.site/Nature-of-code-_-Bei-s-week-1-blog-f6b45e737ab5440b98e1514fc481e45d)
 * Christina  - [Random_Walker](https://christinacappelli.notion.site/RandomWalker-P1-a17021b6a1f6472e93ddf5378ee7ef5b)
-* Ijon - [Sunset Wave](https://wp.nyu.edu/tischschoolofthearts-ijon/noc-w1-random/)
+* Ijon - [random](https://wp.nyu.edu/tischschoolofthearts-ijon/noc-w1-random/)
 * Yan - [Random...](https://ssyan.notion.site/Week-1-Random-Walk-f663ae6a2ac349c8b056bfb51836505a)
 * Addison - [Walk Paper Scissors (thought I had posted this last night 😅)](https://itpandmeaddisonworthington.wordpress.com/2023/02/01/nature-of-code-week-1-random-walker/)
 * Tuan - [Random Walker](https://tuan-huang.notion.site/week-1-cdcedff82faa4581a36b7112f09afc38)
