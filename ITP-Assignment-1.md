@@ -20,5 +20,5 @@
 * Shirley Wu - [WebGL setup](https://observablehq.com/@sxywu/00-webgl-setup?collection=@sxywu/nature-of-code-w-webgl), [WebGL fundamentals](https://observablehq.com/@sxywu/00-2-webgl-fundamentals?collection=@sxywu/nature-of-code-w-webgl), [random walk paint splatters](https://observablehq.com/@sxywu/01-random-walks?collection=@sxywu/nature-of-code-w-webgl)
 * Gracia - [Random_Walk_Watercolor](https://www.notion.so/The_Nature_of_Code_Week_1-596a639b167a4b78b3eec8cd275f7bf0)
 * Bei - [Random_Walk](https://beihu.notion.site/Nature-of-code-_-Bei-s-week-1-blog-f6b45e737ab5440b98e1514fc481e45d)
-* Christina  - [RandomWalker] (https://christinacappelli.notion.site/RandomWalker-P1-a17021b6a1f6472e93ddf5378ee7ef5b)
+* Christina  - [Random_Walker](https://christinacappelli.notion.site/RandomWalker-P1-a17021b6a1f6472e93ddf5378ee7ef5b)
 
