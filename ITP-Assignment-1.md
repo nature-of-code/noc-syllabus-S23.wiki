@@ -15,4 +15,5 @@
 * Rui Shang - [Neural climber](https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402)
 * Tash Trebisacci - [Light abstracted raindrops](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Sarah Elix - [Random walker](https://selix.squarespace.com/itpclassprojects/natureofcode-week1)
+* Lenin Compres - [Random Walker](https://lenino.notion.site/Assignment-1-Random-Walker-fd73d6db68144912b67f4fc0b1e466fe)
 
