@@ -18,4 +18,5 @@
 * Lenin Compres - [Random Walker](https://lenino.notion.site/Assignment-1-Random-Walker-fd73d6db68144912b67f4fc0b1e466fe)
 * Ziwei Ji - [Aqua Plant](https://artistjzw.wixsite.com/jiziwei-at-itp/w1-random-walk)
 * Shirley Wu - [WebGL setup](https://observablehq.com/@sxywu/00-webgl-setup?collection=@sxywu/nature-of-code-w-webgl), [WebGL fundamentals](https://observablehq.com/@sxywu/00-2-webgl-fundamentals?collection=@sxywu/nature-of-code-w-webgl), [random walk paint splatters](https://observablehq.com/@sxywu/01-random-walks?collection=@sxywu/nature-of-code-w-webgl)
+* Gracia - [Random_Walk_Watercolor](https://docs.google.com/document/d/1dsUhnP3vRJoy5j5bm9GgUWW8pHf9AJlgReC3pJWir4c/edit?usp=sharing)
 
