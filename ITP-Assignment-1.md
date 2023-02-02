@@ -17,4 +17,5 @@
 * Sarah Elix - [Random walker](https://selix.squarespace.com/itpclassprojects/natureofcode-week1)
 * Lenin Compres - [Random Walker](https://lenino.notion.site/Assignment-1-Random-Walker-fd73d6db68144912b67f4fc0b1e466fe)
 * Ziwei Ji - [Aqua Plant](https://artistjzw.wixsite.com/jiziwei-at-itp/w1-random-walk)
+* Shirley Wu - [WebGL setup](https://observablehq.com/@sxywu/00-webgl-setup?collection=@sxywu/nature-of-code-w-webgl), [WebGL fundamentals](https://observablehq.com/@sxywu/00-2-webgl-fundamentals?collection=@sxywu/nature-of-code-w-webgl), [random walk paint splatters](https://observablehq.com/@sxywu/01-random-walks?collection=@sxywu/nature-of-code-w-webgl)
 
