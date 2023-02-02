@@ -19,4 +19,5 @@
 * Ziwei Ji - [Aqua Plant](https://artistjzw.wixsite.com/jiziwei-at-itp/w1-random-walk)
 * Shirley Wu - [WebGL setup](https://observablehq.com/@sxywu/00-webgl-setup?collection=@sxywu/nature-of-code-w-webgl), [WebGL fundamentals](https://observablehq.com/@sxywu/00-2-webgl-fundamentals?collection=@sxywu/nature-of-code-w-webgl), [random walk paint splatters](https://observablehq.com/@sxywu/01-random-walks?collection=@sxywu/nature-of-code-w-webgl)
 * Gracia - [Random_Walk_Watercolor](https://docs.google.com/document/d/1dsUhnP3vRJoy5j5bm9GgUWW8pHf9AJlgReC3pJWir4c/edit?usp=sharing)
+* Bei - [Random_Walk](https://www.notion.so/beihu/Nature-of-code-_-Bei-s-week-1-blog-f6b45e737ab5440b98e1514fc481e45d)
 
