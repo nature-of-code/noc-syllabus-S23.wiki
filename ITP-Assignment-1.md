@@ -23,4 +23,5 @@
 * Christina  - [Random_Walker](https://christinacappelli.notion.site/RandomWalker-P1-a17021b6a1f6472e93ddf5378ee7ef5b)
 * Ijon - [Sunset Wave](https://wp.nyu.edu/tischschoolofthearts-ijon/noc-w1-random/)
 * Yan - [Random...](https://ssyan.notion.site/Week-1-Random-Walk-f663ae6a2ac349c8b056bfb51836505a)
+* Addison - [Walk Paper Scissors (thought I had posted this last night 😅)](https://itpandmeaddisonworthington.wordpress.com/2023/02/01/nature-of-code-week-1-random-walker/)
 
