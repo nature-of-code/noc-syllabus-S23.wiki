@@ -16,4 +16,5 @@
 * Tash Trebisacci - [Light abstracted raindrops](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Sarah Elix - [Random walker](https://selix.squarespace.com/itpclassprojects/natureofcode-week1)
 * Lenin Compres - [Random Walker](https://lenino.notion.site/Assignment-1-Random-Walker-fd73d6db68144912b67f4fc0b1e466fe)
+* Ziwei Ji - [Aqua Plant](https://artistjzw.wixsite.com/jiziwei-at-itp/w1-random-walk)
 
