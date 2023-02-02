@@ -22,4 +22,5 @@
 * Bei - [Random_Walk](https://beihu.notion.site/Nature-of-code-_-Bei-s-week-1-blog-f6b45e737ab5440b98e1514fc481e45d)
 * Christina  - [Random_Walker](https://christinacappelli.notion.site/RandomWalker-P1-a17021b6a1f6472e93ddf5378ee7ef5b)
 * Ijon - [Sunset Wave](https://wp.nyu.edu/tischschoolofthearts-ijon/noc-w1-random/)
+* Yan - [Random...](https://ssyan.notion.site/Week-1-Random-Walk-f663ae6a2ac349c8b056bfb51836505a)
 
