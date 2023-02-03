@@ -8,3 +8,23 @@
 ### Post your work
 
 * Name - [Assignment Title](url)
+* Gracy -
+* Rui -
+* Tash -
+* Sarah -
+* Lenin -
+* Ziwei -
+* Shirley -
+* Gracia -
+* Bei -
+* Christina  -
+* Ijon -
+* Yan -
+* Addison -
+* Tuan -
+* Adnan - 
+* Yeseul - 
+* Gabe - 
+* Zeshu - 
+
+
