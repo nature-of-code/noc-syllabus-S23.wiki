@@ -4,5 +4,5 @@
 
 ## ITP
 * [Assignment 1](ITP-Assignment-1)
-* [Assignment 1](ITP-Assignment-2)
+* [Assignment 2](ITP-Assignment-2)
 
