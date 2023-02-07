@@ -9,7 +9,7 @@
 
 * Name - [Assignment Title](url)
 * Sasha - 
-* Hershey - 
+* Hershey - [Fish](https://www.notion.so/Week-2-Creature-c9711611fae3417f82d07b690dd8dd8c)
 * Watson - 
 * Emily - 
 * Robin - 
