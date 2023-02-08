@@ -18,7 +18,7 @@
 * Cindy - [Fluffy Ball](https://www.notion.so/HW2-Vector-1c1b06055e6146b2adb32dba2518c8ae)
 * Kaitlyn - 
 * Vivianne - 
-* Edward - [Branched Feathers](https://happy-gazelle-f56.notion.site/Branching-Feathers-fedd1e87e5ba498e92a9f22b4d315741)
+* Edward - [Branching Feathers](https://happy-gazelle-f56.notion.site/Branching-Feathers-fedd1e87e5ba498e92a9f22b4d315741)
 * Chunyi - 
 * Ruh - 
 * Carolina - [A Tulip](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-two)
