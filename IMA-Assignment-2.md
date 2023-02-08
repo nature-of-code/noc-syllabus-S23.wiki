@@ -21,7 +21,7 @@
 * Edward - 
 * Chunyi - 
 * Ruh - 
-* Carolina - 
+* Carolina - [A Tulip](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-two)
 * Andie - 
 * Drew - 
 * Brian - 
