@@ -15,7 +15,7 @@
 * Robin - 
 * June - 
 * Jack - 
-* Cindy - 
+* Cindy - [Fluffy Ball](https://www.notion.so/HW2-Vector-1c1b06055e6146b2adb32dba2518c8ae)
 * Kaitlyn - 
 * Vivianne - 
 * Edward - 
