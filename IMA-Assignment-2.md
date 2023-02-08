@@ -11,7 +11,7 @@
 * Sasha - [Falling Leaves](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Hershey - [Fish](https://www.notion.so/Week-2-Creature-c9711611fae3417f82d07b690dd8dd8c)
 * Watson - 
-* Emily - 
+* Emily - [Plastic Starfish](https://woolen-cod-e37.notion.site/Wk-2-Vector-087996aebd394dba907651533e0b03ec)
 * Robin - 
 * June - 
 * Jack - 
