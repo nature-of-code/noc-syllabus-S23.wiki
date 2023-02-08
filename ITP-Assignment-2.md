@@ -14,7 +14,7 @@
 * Sarah -
 * Lenin -
 * Ziwei -
-* Shirley -
+* Shirley - [vectors & brush strokes](https://observablehq.com/@sxywu/02-noc-vectors)
 * Gracia -
 * Bei -
 * Christina  -
