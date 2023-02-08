@@ -16,7 +16,6 @@
 * June - 
 * Jack - [Entangled Gemini](https://bramasole030206.notion.site/Entangled-Gemini-36ec3382bb3243b6871a7c126df0f6c4)
 * Cindy - [Fluffy Ball](https://www.notion.so/HW2-Vector-1c1b06055e6146b2adb32dba2518c8ae)
-* Kaitlyn - 
 * Vivianne - 
 * Edward - [Branching Feathers](https://happy-gazelle-f56.notion.site/Branching-Feathers-fedd1e87e5ba498e92a9f22b4d315741)
 * Chunyi - 
