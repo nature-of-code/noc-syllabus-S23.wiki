@@ -21,7 +21,7 @@
 * Chunyi - 
 * Ruh - 
 * Carolina - [A Tulip](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-two)
-* Andie - 
+* Andie - [A Bug Generator for My Cat](https://picayune-splash-e49.notion.site/Nature-of-Code-Andie-s-Blog-eafb5e68e73f4f83a3829e5e69c871d8)
 * Drew - 
 * Brian - 
 * Mickey - 
