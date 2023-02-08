@@ -29,3 +29,4 @@
 * Andie - [Indecisive Walker - the blog post is on the way](https://editor.p5js.org/Andie/sketches/v1Dm0VL6_)
 * Drew Brown - [Wheat Grower](https://wp.nyu.edu/drew/grow-your-own-wheat-field/)
 * Mickey Oh - [p5 Patient Monitor](https://wp.nyu.edu/mickey/2023/01/31/random-walker/)
+* Brian Kang: [Fireflies](https://nature-of-code-blog.webflow.io/assignment-1)
