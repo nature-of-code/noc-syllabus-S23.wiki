@@ -25,4 +25,4 @@
 * Drew - [Clean the Floor!](https://wp.nyu.edu/drew/clean-the-floor/)
 * Brian - 
 * Mickey - 
-* Jocelyn
+* Jocelyn(https://rapidprototyping203538254.wordpress.com/2023/02/08/homework-2/)
