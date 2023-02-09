@@ -10,7 +10,7 @@
 * Name - [Assignment Title](url)
 * Gracy - [emotional in the matrix](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week2/assingment.md)
 * Rui -
-* Tash -
+* Tash - [Exercising Vector Topics](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Sarah - [Vector exploration](https://selix.squarespace.com/itpclassprojects/natureofcode-week2)
 * Lenin -
 * Ziwei - [aqua plants made by vector](https://artistjzw.wixsite.com/jiziwei-at-itp/w2-vector-iteration)
