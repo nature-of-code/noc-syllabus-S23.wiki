@@ -9,7 +9,7 @@
 
 * Name - [Assignment Title](url)
 * Gracy - [emotional in the matrix](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week2/assingment.md)
-* Rui - [DOTS!DOTS!]https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402?pvs=4
+* Rui - [DOTS!DOTS!] (https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402?pvs=4)
 * Tash - [Exercising Vector Topics](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Sarah - [Vector exploration](https://selix.squarespace.com/itpclassprojects/natureofcode-week2)
 * Lenin -
