@@ -16,7 +16,7 @@
 * Ziwei - [aqua plants made by vector](https://artistjzw.wixsite.com/jiziwei-at-itp/w2-vector-iteration)
 * Shirley - [vectors & brush strokes](https://observablehq.com/@sxywu/02-noc-vectors)
 * Gracia - [bubble chain](https://nutritious-pumpkin-43e.notion.site/Vector-6f076db62ffa46b4a6d55ff4eb5036e4)
-* Bei -
+* Bei - [Levy Flight](https://beihu.notion.site/Nature-of-code-_-Bei-s-week-2-blog-6c052352b6ad43b9ad156bbcc2e56112)
 * Christina  -
 * Ijon -
 * Yan -
