@@ -21,7 +21,7 @@
 * Ijon -
 * Yan -
 * Addison -
-* Tuan -
+* Tuan - [flocking + spinning grid](https://tuan-huang.notion.site/flocking-spinning-grid-dbec0b9352194b609ea816fdf3581722)
 * Adnan - 
 * Yeseul - 
 * Gabe - 
