@@ -13,7 +13,7 @@
 * Tash -
 * Sarah - [Vector exploration](https://selix.squarespace.com/itpclassprojects/natureofcode-week2)
 * Lenin -
-* Ziwei - [aqua plants made by vector](https://editor.p5js.org/jiziwei/sketches/YJt1pkAku)
+* Ziwei - [aqua plants made by vector](https://artistjzw.wixsite.com/jiziwei-at-itp/w2-vector-iteration)
 * Shirley - [vectors & brush strokes](https://observablehq.com/@sxywu/02-noc-vectors)
 * Gracia - [bubble chain](https://nutritious-pumpkin-43e.notion.site/Vector-6f076db62ffa46b4a6d55ff4eb5036e4)
 * Bei -
