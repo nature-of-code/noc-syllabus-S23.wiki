@@ -18,7 +18,7 @@
 * Gracia - [bubble chain](https://nutritious-pumpkin-43e.notion.site/Vector-6f076db62ffa46b4a6d55ff4eb5036e4)
 * Bei - [Levy Flight](https://beihu.notion.site/Nature-of-code-_-Bei-s-week-2-blog-6c052352b6ad43b9ad156bbcc2e56112)
 * Christina  - [Shapes](https://www.notion.so/christinacappelli/Vectors-P2-54811c68f82f4e9da68eb4e9497ecd6e)
-* Ijon -
+* Ijon - [Vector](https://wp.nyu.edu/tischschoolofthearts-ijon/noc-w2-vector/)
 * Yan - [3D Aggregation](https://ssyan.notion.site/Week-2-Vector-f4177a247e054568b802679c6fd42e87)
 * Addison - [Walk Paper Vectors](https://itpandmeaddisonworthington.wordpress.com/2023/02/08/noc-week-2-vector-variation/)
 * Tuan - [flocking + spinning grid](https://tuan-huang.notion.site/flocking-spinning-grid-dbec0b9352194b609ea816fdf3581722)
