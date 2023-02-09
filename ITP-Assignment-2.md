@@ -24,7 +24,7 @@
 * Tuan - [flocking + spinning grid](https://tuan-huang.notion.site/flocking-spinning-grid-dbec0b9352194b609ea816fdf3581722)
 * Yeseul - [Lace](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
 * Gabe - 
-* Zeshu - (https://editor.p5js.org/zz2952/full/t6Gl21-2x)
+* Zeshu - [Flying fly](https://editor.p5js.org/zz2952/full/t6Gl21-2x)
 * Yu-Ying -
 
 
