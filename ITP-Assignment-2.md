@@ -23,7 +23,7 @@
 * Addison - [Walk Paper Vectors](https://itpandmeaddisonworthington.wordpress.com/2023/02/08/noc-week-2-vector-variation/)
 * Tuan - [flocking + spinning grid](https://tuan-huang.notion.site/flocking-spinning-grid-dbec0b9352194b609ea816fdf3581722)
 * Adnan - 
-* Yeseul - [Lace] (https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
+* Yeseul - [Lace](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
 * Gabe - 
 * Zeshu - 
 
