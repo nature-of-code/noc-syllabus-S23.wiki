@@ -8,7 +8,7 @@
 ### Post your work
 
 * Name - [Assignment Title](url)
-* Gracy -
+* Gracy - [emotional in the matrix](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week2/assingment.md)
 * Rui -
 * Tash -
 * Sarah - [Vector exploration](https://selix.squarespace.com/itpclassprojects/natureofcode-week2)
