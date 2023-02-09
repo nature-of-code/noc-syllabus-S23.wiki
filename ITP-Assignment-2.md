@@ -25,5 +25,6 @@
 * Yeseul - [Lace](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
 * Gabe - 
 * Zeshu - 
+* Yu-Ying -
 
 
