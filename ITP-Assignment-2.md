@@ -17,7 +17,7 @@
 * Shirley - [vectors & brush strokes](https://observablehq.com/@sxywu/02-noc-vectors)
 * Gracia - [bubble chain](https://nutritious-pumpkin-43e.notion.site/Vector-6f076db62ffa46b4a6d55ff4eb5036e4)
 * Bei - [Levy Flight](https://beihu.notion.site/Nature-of-code-_-Bei-s-week-2-blog-6c052352b6ad43b9ad156bbcc2e56112)
-* Christina  - https://www.notion.so/christinacappelli/Vectors-P2-54811c68f82f4e9da68eb4e9497ecd6e
+* Christina  - [Shapes](https://www.notion.so/christinacappelli/Vectors-P2-54811c68f82f4e9da68eb4e9497ecd6e)
 * Ijon -
 * Yan -
 * Addison - [Walk Paper Vectors](https://itpandmeaddisonworthington.wordpress.com/2023/02/08/noc-week-2-vector-variation/)
