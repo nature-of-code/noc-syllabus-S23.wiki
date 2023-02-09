@@ -15,7 +15,7 @@
 * Lenin -
 * Ziwei -
 * Shirley - [vectors & brush strokes](https://observablehq.com/@sxywu/02-noc-vectors)
-* Gracia -
+* Gracia - [bubble chain](https://nutritious-pumpkin-43e.notion.site/Vector-6f076db62ffa46b4a6d55ff4eb5036e4)
 * Bei -
 * Christina  -
 * Ijon -
