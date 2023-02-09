@@ -12,7 +12,7 @@
 * Rui - [DOTS!DOTS!](https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402?pvs=4)
 * Tash - [Exercising Vector Topics](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Sarah - [Vector exploration](https://selix.squarespace.com/itpclassprojects/natureofcode-week2)
-* Lenin - [Vector and OOS] (https://lenino.notion.site/Nature-of-code-Assignments-fd73d6db68144912b67f4fc0b1e466fe)
+* Lenin - [Vectors and OOS](https://lenino.notion.site/Nature-of-code-Assignments-fd73d6db68144912b67f4fc0b1e466fe)
 * Ziwei - [aqua plants made by vector](https://artistjzw.wixsite.com/jiziwei-at-itp/w2-vector-iteration)
 * Shirley - [vectors & brush strokes](https://observablehq.com/@sxywu/02-noc-vectors)
 * Gracia - [bubble chain](https://nutritious-pumpkin-43e.notion.site/Vector-6f076db62ffa46b4a6d55ff4eb5036e4)
