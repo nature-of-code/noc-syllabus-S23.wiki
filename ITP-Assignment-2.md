@@ -20,7 +20,7 @@
 * Christina  -
 * Ijon -
 * Yan -
-* Addison -
+* Addison - [Walk Paper Vectors](https://itpandmeaddisonworthington.wordpress.com/2023/02/08/noc-week-2-vector-variation/)
 * Tuan - [flocking + spinning grid](https://tuan-huang.notion.site/flocking-spinning-grid-dbec0b9352194b609ea816fdf3581722)
 * Adnan - 
 * Yeseul - 
