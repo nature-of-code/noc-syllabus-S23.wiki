@@ -11,7 +11,7 @@
 * Gracy -
 * Rui -
 * Tash -
-* Sarah - [Vector exploration] (https://selix.squarespace.com/itpclassprojects/natureofcode-week2)
+* Sarah - [Vector exploration](https://selix.squarespace.com/itpclassprojects/natureofcode-week2)
 * Lenin -
 * Ziwei -
 * Shirley - [vectors & brush strokes](https://observablehq.com/@sxywu/02-noc-vectors)
