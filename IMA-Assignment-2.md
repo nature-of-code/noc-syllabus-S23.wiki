@@ -10,7 +10,7 @@
 * Name - [Assignment Title](url)
 * Sasha - [Falling Leaves](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Hershey - [Fish](https://www.notion.so/Week-2-Creature-c9711611fae3417f82d07b690dd8dd8c)
-* Watson - 
+* Watson - [Snow controller](https://shine-machine-91f.notion.site/Snow-Controller-4332955902e64b15b3767fcc3bd77dcf)
 * Emily - [Plastic Starfish](https://woolen-cod-e37.notion.site/Wk-2-Vector-087996aebd394dba907651533e0b03ec)
 * Robin - [Firework](https://wp.nyu.edu/robinxie/2023/02/08/nof_week2_vectors/)
 * June - [Morphing Point Cloud](https://quixotic-mandible-495.notion.site/NOC-2-Vector-d77ba47c234a4b1bba2c0bbee46bc66c)
