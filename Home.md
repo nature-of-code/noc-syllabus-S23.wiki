@@ -1,8 +1,10 @@
 ## IMA
-* [Assignment 1](IMA-Assignment-1)
-* [Assignment 2](IMA-Assignment-2)
+* [Assignment 1](IMA-Assignment-1) - random
+* [Assignment 2](IMA-Assignment-2) - vectors
+* [Assignment 2](IMA-Assignment-3) - forces
 
 ## ITP
-* [Assignment 1](ITP-Assignment-1)
-* [Assignment 2](ITP-Assignment-2)
+* [Assignment 1](ITP-Assignment-1) - random
+* [Assignment 2](ITP-Assignment-2) - vectors
+* [Assignment 2](IMA-Assignment-3) - forces
 
