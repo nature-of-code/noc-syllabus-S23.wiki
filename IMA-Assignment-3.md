@@ -11,7 +11,7 @@
 
 * Name - [title](url)
 * Chunyi -
-* Sasha -
+* Sasha - [Red Balloon](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Drew -
 * Andie -
 * Jack -
