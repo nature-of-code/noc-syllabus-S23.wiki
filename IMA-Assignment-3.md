@@ -23,7 +23,7 @@
 * Vivianne -
 * Cindy -
 * Edward -
-* Hershey -
+* Hershey - [fish](https://www.notion.so/Week-3-Force-30773fa3953a4a8c9bd5c40c84320d65?pvs=4)
 * Watson -
 * Robin -
 * Jocelyn -
