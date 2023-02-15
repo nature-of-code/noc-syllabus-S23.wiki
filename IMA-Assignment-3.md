@@ -27,4 +27,4 @@
 * Watson -
 * Robin -
 * Jocelyn -
-* Carolina -
+* Carolina - [Windy Target](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-three)
