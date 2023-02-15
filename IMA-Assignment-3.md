@@ -25,6 +25,6 @@
 * Edward -
 * Hershey - [Foraging Amidst the Whirling Vortex](https://www.notion.so/Week-3-Force-30773fa3953a4a8c9bd5c40c84320d65?pvs=4)
 * Watson -
-* Robin -
+* Robin - [Blowing Candle](https://wp.nyu.edu/robinxie/2023/02/15/nof_week3_forces/)
 * Jocelyn -
 * Carolina - [Windy Target](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-three)
