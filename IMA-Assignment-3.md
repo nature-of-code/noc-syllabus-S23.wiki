@@ -17,7 +17,7 @@
 * Jack - [Valentine's Illusion](https://www.notion.so/bramasole030206/Valentine-s-Illusion-1bd8a0742924430e85a6b29054fdc4fc?pvs=4)
 * Mickey -
 * Emily -[Sandy Pendulum](https://woolen-cod-e37.notion.site/Wk-3-539e1b679d764c629db075a0219d97e5)
-* Brian - [Bouncy Balloons] (https://nature-of-code-blog.webflow.io/assignment-pages/assignment-3)
+* Brian - [Bouncy Balloons](https://nature-of-code-blog.webflow.io/assignment-pages/assignment-3)
 * June - [✨ MidNight Pixie Dust Forest & 🌊 Ocean Tide Force](https://quixotic-mandible-495.notion.site/NOC-3-Forces-89c31c1a4d2d4390845c6bc6912b9821)
 * Ruh -
 * Vivianne - [Roche Limit](https://humble-rock-c7c.notion.site/Roche-Limit-db6c61f60a9b41f5b9a42e2d2e1dd644)
