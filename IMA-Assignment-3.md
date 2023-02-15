@@ -20,7 +20,7 @@
 * Brian -
 * June - [✨ MidNight Pixie Dust Forest & 🌊 Ocean Tide Force](https://quixotic-mandible-495.notion.site/NOC-3-Forces-89c31c1a4d2d4390845c6bc6912b9821)
 * Ruh -
-* Vivianne -
+* Vivianne - [Roche Limit](https://humble-rock-c7c.notion.site/Roche-Limit-db6c61f60a9b41f5b9a42e2d2e1dd644)
 * Cindy - [Fluffy balls in rain](https://www.notion.so/HW3-Force-a53b95b6bdb440c9832d5b49a043c69a)
 * Edward - [Naked Singularities](https://happy-gazelle-f56.notion.site/Naked-Singularity-3d09a5023ff046ed96cd4999e438f405)
 * Hershey - [Foraging Amidst the Whirling Vortex](https://www.notion.so/Week-3-Force-30773fa3953a4a8c9bd5c40c84320d65?pvs=4)
