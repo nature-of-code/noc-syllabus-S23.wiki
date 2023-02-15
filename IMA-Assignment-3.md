@@ -16,7 +16,7 @@
 * Andie - [Minimalistic Birthday Card](https://picayune-splash-e49.notion.site/Assignment-3-Birthday-Card-a94f1e1c9247410bacb9fd386e7d8f1c)
 * Jack - [Valentine's Illusion](https://www.notion.so/bramasole030206/Valentine-s-Illusion-1bd8a0742924430e85a6b29054fdc4fc?pvs=4)
 * Mickey -
-* Emily -
+* Emily -[Sandy Pendulum](https://woolen-cod-e37.notion.site/Wk-3-539e1b679d764c629db075a0219d97e5)
 * Brian -
 * June -
 * Ruh -
