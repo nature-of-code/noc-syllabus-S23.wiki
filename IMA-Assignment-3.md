@@ -22,7 +22,7 @@
 * Ruh -
 * Vivianne -
 * Cindy - [Fluffy balls in rain](https://www.notion.so/HW3-Force-a53b95b6bdb440c9832d5b49a043c69a)
-* Edward -
+* Edward - [Naked Singularities](https://happy-gazelle-f56.notion.site/Naked-Singularity-3d09a5023ff046ed96cd4999e438f405)
 * Hershey - [Foraging Amidst the Whirling Vortex](https://www.notion.so/Week-3-Force-30773fa3953a4a8c9bd5c40c84320d65?pvs=4)
 * Watson -
 * Robin - [Blowing Candle](https://wp.nyu.edu/robinxie/2023/02/15/nof_week3_forces/)
