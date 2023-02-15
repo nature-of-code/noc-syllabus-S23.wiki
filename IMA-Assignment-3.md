@@ -14,7 +14,7 @@
 * Sasha - [Red Balloon](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Drew -
 * Andie -
-* Jack - [Valentine's Illusion] (https://www.notion.so/bramasole030206/Valentine-s-Illusion-1bd8a0742924430e85a6b29054fdc4fc?pvs=4)
+* Jack - [Valentine's Illusion](https://www.notion.so/bramasole030206/Valentine-s-Illusion-1bd8a0742924430e85a6b29054fdc4fc?pvs=4)
 * Mickey -
 * Emily -
 * Brian -
