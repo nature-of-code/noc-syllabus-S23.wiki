@@ -19,7 +19,7 @@
 * Vivianne - [Red & Blue](https://humble-rock-c7c.notion.site/Red-and-Blue-4ca3dc0c0ae446ef88b3acc3c79f6682)
 * Edward - [Branching Feathers](https://happy-gazelle-f56.notion.site/Branching-Feathers-fedd1e87e5ba498e92a9f22b4d315741)
 * Chunyi - [Rhythm Bouncing Balls](https://wp.nyu.edu/chunyiy/2023/02/08/nature-of-code-week-2-rhythm-bouncing-balls/)
-* Ruh - 
+* Ruh - [Self Portrait](https://www.notion.so/Nature-of-Code-Homeworks-665c6abf98874738b628e813cd7d2594)
 * Carolina - [A Tulip](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-two)
 * Andie - [A Bug Generator for My Cat](https://picayune-splash-e49.notion.site/Nature-of-Code-Andie-s-Blog-eafb5e68e73f4f83a3829e5e69c871d8)
 * Drew - [Clean the Floor!](https://wp.nyu.edu/drew/clean-the-floor/)
