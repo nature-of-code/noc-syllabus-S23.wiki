@@ -1,1 +1,0 @@
-https://github.com/nature-of-code/noc-syllabus-S23.wiki.git
