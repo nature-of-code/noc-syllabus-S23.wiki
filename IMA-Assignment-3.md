@@ -18,7 +18,7 @@
 * Mickey -
 * Emily -[Sandy Pendulum](https://woolen-cod-e37.notion.site/Wk-3-539e1b679d764c629db075a0219d97e5)
 * Brian -
-* June -
+* June - [✨ MidNight Pixie Dust Forest & 🌊 Ocean Tide Force](https://quixotic-mandible-495.notion.site/NOC-3-Forces-89c31c1a4d2d4390845c6bc6912b9821)
 * Ruh -
 * Vivianne -
 * Cindy - [Fluffy balls in rain](https://www.notion.so/HW3-Force-a53b95b6bdb440c9832d5b49a043c69a)
