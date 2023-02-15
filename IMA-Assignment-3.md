@@ -21,7 +21,7 @@
 * June -
 * Ruh -
 * Vivianne -
-* Cindy -
+* Cindy - [Fluffy balls in rain](https://www.notion.so/HW3-Force-a53b95b6bdb440c9832d5b49a043c69a)
 * Edward -
 * Hershey - [Foraging Amidst the Whirling Vortex](https://www.notion.so/Week-3-Force-30773fa3953a4a8c9bd5c40c84320d65?pvs=4)
 * Watson -
