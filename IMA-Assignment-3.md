@@ -28,4 +28,4 @@
 * Robin - [Blowing Candle](https://wp.nyu.edu/robinxie/2023/02/15/nof_week3_forces/)
 * Jocelyn -
 * Carolina - [Windy Target](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-three)
-* Christina [H20 Swim] (https://editor.p5js.org/christinacappelli/sketches/RbNxviuVr)
+* Christina - [H20 Swim](https://editor.p5js.org/christinacappelli/sketches/RbNxviuVr)
