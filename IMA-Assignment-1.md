@@ -26,7 +26,7 @@
 * Chunyi Yang - [Assignment 1](https://wp.nyu.edu/chunyiy/2023/02/01/nature-of-code-week-1-random-walker/)
 * Ruh - [Week 1:"Splash"](https://docs.google.com/document/d/1j_2ux9NlxSEJ5ItDfi08efKpYp3Uzq0U01_d-B1VjxI/edit?usp=sharing)
 * Carolina - [Out of the Blue](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-one)
-* Andie - [Indecisive Walker - the blog post is on the way](https://editor.p5js.org/Andie/sketches/v1Dm0VL6_)
+* Andie - [Indecisive Walker - the blog post is on the way](https://picayune-splash-e49.notion.site/Assignment-1-Indecisive-Walker-21e546fb637342e0a8540d0f0d7201b6)
 * Drew Brown - [Wheat Grower](https://wp.nyu.edu/drew/grow-your-own-wheat-field/)
 * Mickey Oh - [p5 Patient Monitor](https://wp.nyu.edu/mickey/2023/01/31/random-walker/)
 * Brian Kang: [Fireflies](https://nature-of-code-blog.webflow.io/assignment-1)
