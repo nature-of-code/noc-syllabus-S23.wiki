@@ -20,3 +20,4 @@
 * Gracy - [Side Scroll Game](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week3/assigment.md)
 * Gracia - [Introvert Ball](https://www.notion.so/Force-6f390dc848d642a296f2214a61a0da0b)
 * Addison - [Bouncing Ball and Controllable Wind](https://itpandmeaddisonworthington.wordpress.com/2023/02/16/nature-of-code-week-3-wind-forces/)
+* Yeseul - [Bouncing Pattern](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
