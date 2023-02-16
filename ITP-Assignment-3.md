@@ -18,3 +18,4 @@
 * Bei - [Attraction+ Trail](https://www.notion.so/beihu/Nature-of-code_Bei-s-week3-blog-f0488e2863fa4b37a3094a1f9c90bd99?pvs=4)
 * Tash - [Supernova](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Gracy - [Side Scroll Game](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week3/assigment.md)
+* Gracia - [Introvert Ball](https://www.notion.so/Force-6f390dc848d642a296f2214a61a0da0b)
