@@ -22,3 +22,4 @@
 * Addison - [Bouncing Ball and Controllable Wind](https://itpandmeaddisonworthington.wordpress.com/2023/02/16/nature-of-code-week-3-wind-forces/)
 * Yeseul - [Bouncing Pattern](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
 * Yan - [Three-body problem](https://ssyan.notion.site/Week-3-Force-a7b4c0eb74b249f2a81e692a2bd989ef)
+* Rui - [invisible liquid](https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402?pvs=4)
