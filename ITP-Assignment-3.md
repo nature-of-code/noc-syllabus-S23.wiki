@@ -15,3 +15,4 @@
 * Shirley - [forces & sparklers](https://observablehq.com/@sxywu/03-forces-sparklers)
 * Ziwei - [bow and arrow](https://editor.p5js.org/jiziwei/sketches/f2hJrOV89)
 * Yu - [bugs attracted by flowers](https://flat-skunk-1db.notion.site/assignment3-a674bfbb574941019c8d1a47e2f80b37)
+* Bei - [Attraction+ Trail](https://www.notion.so/beihu/Nature-of-code_Bei-s-week3-blog-f0488e2863fa4b37a3094a1f9c90bd99?pvs=4)
