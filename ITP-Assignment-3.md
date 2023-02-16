@@ -12,3 +12,4 @@
 * Name - [title](url)
 * Sarah - [Drag force intersection](https://selix.squarespace.com/itpclassprojects/natureofcode-week3)
 * Lenin - [From a ball pit to a fish tank](https://lenino.notion.site/Nature-of-code-Assignments-fd73d6db68144912b67f4fc0b1e466fe)
+* Shirley - [forces & sparklers](https://observablehq.com/@sxywu/03-forces-sparklers)
