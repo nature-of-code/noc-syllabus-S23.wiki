@@ -19,3 +19,4 @@
 * Tash - [Supernova](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Gracy - [Side Scroll Game](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week3/assigment.md)
 * Gracia - [Introvert Ball](https://www.notion.so/Force-6f390dc848d642a296f2214a61a0da0b)
+* Addison - [Bouncing Ball and Controllable Wind](https://itpandmeaddisonworthington.wordpress.com/2023/02/16/nature-of-code-week-3-wind-forces/)
