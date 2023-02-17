@@ -24,3 +24,4 @@
 * Yan - [Three-body problem](https://ssyan.notion.site/Week-3-Force-a7b4c0eb74b249f2a81e692a2bd989ef)
 * Rui - [invisible liquid](https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402?pvs=4)
 * Christina - [H20 Swim](https://editor.p5js.org/christinacappelli/sketches/RbNxviuVr)
+* Tuan - [Animated Textures](https://tuan-huang.notion.site/physics-engine-9764036ee078493d956519e0ea0fd9d9)
