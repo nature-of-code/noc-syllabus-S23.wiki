@@ -10,7 +10,7 @@
 ### Post your work
 
 * Name - [title](url)
-* Chunyi -
+* Chunyi - [Paper Toss](https://wp.nyu.edu/chunyiy/2023/02/17/nature-of-code-week-3/)
 * Sasha - [Red Balloon](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Drew - [Balloons Bonanza](https://wp.nyu.edu/drew/balloons-bonanza/)
 * Andie - [Minimalistic Birthday Card](https://picayune-splash-e49.notion.site/Assignment-3-Birthday-Card-a94f1e1c9247410bacb9fd386e7d8f1c)
