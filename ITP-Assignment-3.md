@@ -2,7 +2,7 @@
 
 1. Review [Module 02](https://github.com/nature-of-code/noc-syllabus-S23/tree/main/module02-forces).
 1. Fill out the survey sent via email!
-1. Post your link by Tuesday night, Feb 14
+1. Post your link by Wednesday night, Feb 15
 
 ### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-S23/tree/main/module02-forces#assignment)
 
