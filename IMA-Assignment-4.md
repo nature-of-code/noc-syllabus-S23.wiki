@@ -5,7 +5,6 @@
 
 ### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-S23/tree/main/module03-osc#assignment)
 
-
 ### Post your work
 
 * Name - [title](url)
