@@ -8,4 +8,4 @@
 ### Post your work
 
 * Name - [title](URL)
-* Zeshu Zhu - [Octopus tentacles]（https://zeshuzhu.com/the-nature-of-code/#osc）
+* Zeshu Zhu - [[Octopus tentacles](https://zeshuzhu.com/the-nature-of-code/#osc)]
