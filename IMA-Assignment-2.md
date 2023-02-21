@@ -24,5 +24,5 @@
 * Andie - [A Bug Generator for My Cat](https://picayune-splash-e49.notion.site/Nature-of-Code-Andie-s-Blog-eafb5e68e73f4f83a3829e5e69c871d8)
 * Drew - [Clean the Floor!](https://wp.nyu.edu/drew/clean-the-floor/)
 * Brian - 
-* Mickey - 
+* Mickey - [Covid Game with Vector](https://wp.nyu.edu/mickey/2023/02/08/vectors/)
 * Jocelyn(https://rapidprototyping203538254.wordpress.com/2023/02/08/homework-2/)
