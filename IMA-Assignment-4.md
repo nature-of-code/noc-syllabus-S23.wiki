@@ -21,7 +21,7 @@
 * Andie - [Slinky!](https://picayune-splash-e49.notion.site/Assignment-4-Slinky-bd49ecc243a64d699bcfb80f2f8465a0)
 * Mickey -
 * Watson -
-* Drew -
+* Drew - [Cannon Commander](https://wp.nyu.edu/drew/cannon-commander/)
 * Brian -
 * Vivianne -
 * Edward - [Beating Heart](https://happy-gazelle-f56.notion.site/Beating-Heart-1c573a5655c04a2f8f5f372f134e35f1)
