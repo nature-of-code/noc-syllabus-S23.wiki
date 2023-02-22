@@ -11,7 +11,7 @@
 * Jack -
 * Robin - [music!](https://wp.nyu.edu/robinxie/2023/02/22/nof_week4_oscillation/)
 * Emily -
-* Carolina -
+* Carolina - [Ribbons](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-four)
 * Chunyi -
 * June -
 * Sasha -
