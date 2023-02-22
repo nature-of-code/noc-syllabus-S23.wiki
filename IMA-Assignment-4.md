@@ -17,7 +17,7 @@
 * Sasha -
 * Cindy -
 * Ruh -
-* Hershey -
+* Hershey - [FlexiGoo](https://www.notion.so/Week-4-Oscillator-4b623e500a8a46059cde3a215a5ddcbe?pvs=4)
 * Andie -
 * Mickey -
 * Watson -
