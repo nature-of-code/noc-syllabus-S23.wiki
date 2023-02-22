@@ -14,7 +14,7 @@
 * Carolina - [Ribbons](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-four)
 * Chunyi -
 * June -
-* Sasha -
+* Sasha - [Flying Creatures](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Cindy -
 * Ruh -
 * Hershey - [FlexiGoo Spherule](https://www.notion.so/Week-4-Oscillator-4b623e500a8a46059cde3a215a5ddcbe?pvs=4)
