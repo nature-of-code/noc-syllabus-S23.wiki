@@ -9,4 +9,4 @@
 
 * Name - [title](URL)
 * Zeshu Zhu - [[Octopus tentacles](https://zeshuzhu.com/the-nature-of-code/#osc)]
-* Sarah - [blobs sort of] (https://www.sarahelix.com/itpprojectblog/natureofcode-week4)
+* Sarah - [blobs sort of](https://www.sarahelix.com/itpprojectblog/natureofcode-week4)
