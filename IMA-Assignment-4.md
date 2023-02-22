@@ -12,7 +12,7 @@
 * Robin - [music!](https://wp.nyu.edu/robinxie/2023/02/22/nof_week4_oscillation/)
 * Emily -
 * Carolina - [Ribbons](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-four)
-* Chunyi -
+* Chunyi - [Revolving door](https://wp.nyu.edu/chunyiy/2023/02/22/nature-of-code-week-4-revolving-door/)
 * June - [Eternal Rose](https://quixotic-mandible-495.notion.site/NOC-4-Oscillating-Motion-c0dac027771c41a89f903a259313aa04)
 * Sasha - [Flying Creatures](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Cindy -
