@@ -25,4 +25,4 @@
 * Brian - [Dot Game, Planet orbit, spring](https://nature-of-code-blog.webflow.io/assignment-pages/assignment-4)
 * Vivianne - [The Void](https://humble-rock-c7c.notion.site/Enter-the-void-6326df09d41948bfa31d26ba6790f332)
 * Edward - [Beating Heart](https://happy-gazelle-f56.notion.site/Beating-Heart-1c573a5655c04a2f8f5f372f134e35f1)
-* Jocelyn -[Experiments](https://wordpress.com/post/natureofcode1.wordpress.com/8)
+* Jocelyn -[Experiments](https://quiver-headline-45c.notion.site/Oscillation-Week-245dea77093542b9bda8c59d8acf55cf)
