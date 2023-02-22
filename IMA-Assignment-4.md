@@ -18,7 +18,7 @@
 * Cindy -
 * Ruh -
 * Hershey - [FlexiGoo Spherule](https://www.notion.so/Week-4-Oscillator-4b623e500a8a46059cde3a215a5ddcbe?pvs=4)
-* Andie - [Slinky!] (https://picayune-splash-e49.notion.site/Assignment-4-Slinky-bd49ecc243a64d699bcfb80f2f8465a0)
+* Andie - [Slinky!](https://picayune-splash-e49.notion.site/Assignment-4-Slinky-bd49ecc243a64d699bcfb80f2f8465a0)
 * Mickey -
 * Watson -
 * Drew -
