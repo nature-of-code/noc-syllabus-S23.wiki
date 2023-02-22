@@ -20,7 +20,7 @@
 * Hershey - [FlexiGoo Spherule](https://www.notion.so/Week-4-Oscillator-4b623e500a8a46059cde3a215a5ddcbe?pvs=4)
 * Andie - [Slinky!](https://picayune-splash-e49.notion.site/Assignment-4-Slinky-bd49ecc243a64d699bcfb80f2f8465a0)
 * Mickey -
-* Watson -
+* Watson -[Happy New Year!](https://www.notion.so/Happy-New-Year-1ca53162451947298f06c564d229a063)
 * Drew - [Cannon Commander](https://wp.nyu.edu/drew/cannon-commander/)
 * Brian - [Dot Game, Planet orbit, spring](https://nature-of-code-blog.webflow.io/assignment-pages/assignment-4)
 * Vivianne - [The Void](https://humble-rock-c7c.notion.site/Enter-the-void-6326df09d41948bfa31d26ba6790f332)
