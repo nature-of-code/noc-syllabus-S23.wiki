@@ -22,7 +22,7 @@
 * Mickey -
 * Watson -
 * Drew - [Cannon Commander](https://wp.nyu.edu/drew/cannon-commander/)
-* Brian -
+* Brian - [Dot Game, Planet orbit, spring](https://nature-of-code-blog.webflow.io/assignment-pages/assignment-4)
 * Vivianne -
 * Edward - [Beating Heart](https://happy-gazelle-f56.notion.site/Beating-Heart-1c573a5655c04a2f8f5f372f134e35f1)
 * Jocelyn -
