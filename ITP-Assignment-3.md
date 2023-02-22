@@ -25,4 +25,4 @@
 * Rui - [invisible liquid](https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402?pvs=4)
 * Christina - [H20 Swim](https://editor.p5js.org/christinacappelli/sketches/RbNxviuVr)
 * Tuan - [Animated Textures](https://tuan-huang.notion.site/physics-engine-9764036ee078493d956519e0ea0fd9d9)
-* Ijon - [Force](https://www.notion.so/Noc-w3-Force-4dd6af53a383496985ce7a28a2321e99?pvs=4)
+* Ijon - [Force](https://artistic-latency-432.notion.site/NoC-w3-Force-4dd6af53a383496985ce7a28a2321e99)
