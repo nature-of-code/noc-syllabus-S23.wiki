@@ -24,5 +24,5 @@
 * Drew -
 * Brian -
 * Vivianne -
-* Edward -
+* Edward - [Beating Heart](https://www.notion.so/Beating-Heart-1c573a5655c04a2f8f5f372f134e35f1?pvs=4)
 * Jocelyn -
