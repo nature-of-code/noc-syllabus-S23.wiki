@@ -10,7 +10,7 @@
 * Name - [title](url)
 * Jack -
 * Robin - [music!](https://wp.nyu.edu/robinxie/2023/02/22/nof_week4_oscillation/)
-* Emily -
+* Emily - [glitching thorns wave](https://woolen-cod-e37.notion.site/Wk-4-Glitching-thorns-wave-de71218482064235a97400efe9617fbb)
 * Carolina - [Ribbons](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-four)
 * Chunyi - [Revolving door](https://wp.nyu.edu/chunyiy/2023/02/22/nature-of-code-week-4-revolving-door/)
 * June - [Eternal Rose](https://quixotic-mandible-495.notion.site/NOC-4-Oscillating-Motion-c0dac027771c41a89f903a259313aa04)
