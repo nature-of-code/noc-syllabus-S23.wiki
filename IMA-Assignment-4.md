@@ -15,7 +15,7 @@
 * Chunyi - [Revolving door](https://wp.nyu.edu/chunyiy/2023/02/22/nature-of-code-week-4-revolving-door/)
 * June - [Eternal Rose](https://quixotic-mandible-495.notion.site/NOC-4-Oscillating-Motion-c0dac027771c41a89f903a259313aa04)
 * Sasha - [Flying Creatures](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
-* Cindy -
+* Cindy -[Fluzzies with Wings](https://www.notion.so/HW4-Oscillation-7d2904ca595746dca1891a7c5e055bc4)
 * Ruh -
 * Hershey - [FlexiGoo Spherule](https://www.notion.so/Week-4-Oscillator-4b623e500a8a46059cde3a215a5ddcbe?pvs=4)
 * Andie - [Slinky!](https://picayune-splash-e49.notion.site/Assignment-4-Slinky-bd49ecc243a64d699bcfb80f2f8465a0)
