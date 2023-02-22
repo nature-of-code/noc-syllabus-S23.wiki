@@ -9,7 +9,7 @@
 
 * Name - [title](url)
 * Jack -
-* Robin -
+* Robin - [music!](https://wp.nyu.edu/robinxie/2023/02/22/nof_week4_oscillation/)
 * Emily -
 * Carolina -
 * Chunyi -
