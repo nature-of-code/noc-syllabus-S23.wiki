@@ -23,6 +23,6 @@
 * Watson -
 * Drew - [Cannon Commander](https://wp.nyu.edu/drew/cannon-commander/)
 * Brian - [Dot Game, Planet orbit, spring](https://nature-of-code-blog.webflow.io/assignment-pages/assignment-4)
-* Vivianne - [Dancing Waves](https://humble-rock-c7c.notion.site/Dancing-Waves-6326df09d41948bfa31d26ba6790f332)
+* Vivianne - [The Void](https://humble-rock-c7c.notion.site/Enter-the-void-6326df09d41948bfa31d26ba6790f332)
 * Edward - [Beating Heart](https://happy-gazelle-f56.notion.site/Beating-Heart-1c573a5655c04a2f8f5f372f134e35f1)
 * Jocelyn -
