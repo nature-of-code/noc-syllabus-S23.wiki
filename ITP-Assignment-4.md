@@ -15,3 +15,4 @@
 * Shirley - [oscillations & water ripples](https://observablehq.com/@sxywu/04-oscillations-water-ripples)
 * Ziwei - [Aurora](https://artistjzw.wixsite.com/jiziwei-at-itp/ocscallation)
 * Tash - [Fencing](https://www.tatianatrebisacci.com/blog/nature-of-code)
+* Gracia - [Times Tables Cardioid Poster](https://nutritious-pumpkin-43e.notion.site/Times-Tables-Cardioid-Poster-19e5fae4da29446f88d4fb5cc3816375)
