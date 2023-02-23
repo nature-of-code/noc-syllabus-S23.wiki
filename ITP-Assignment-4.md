@@ -14,3 +14,4 @@
 * Tuan - [spring text](https://tuan-huang.notion.site/7a11d943ed4a4b66a8f56586ed53f45d)
 * Shirley - [oscillations & water ripples](https://observablehq.com/@sxywu/04-oscillations-water-ripples)
 * Ziwei - [Aurora](https://artistjzw.wixsite.com/jiziwei-at-itp/ocscallation)
+* Tash - [Fencing](https://www.tatianatrebisacci.com/blog/nature-of-code)
