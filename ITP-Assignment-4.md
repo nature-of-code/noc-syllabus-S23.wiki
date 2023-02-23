@@ -8,7 +8,7 @@
 ### Post your work
 
 * Name - [title](URL)
-* Zeshu Zhu - [[Octopus tentacles](https://zeshuzhu.com/the-nature-of-code/#osc)]
+* Zeshu Zhu - [Octopus tentacles](https://zeshuzhu.com/the-nature-of-code/#osc)
 * Sarah - [blobs sort of](https://www.sarahelix.com/itpprojectblog/natureofcode-week4)
 * Yu - [no title](https://flat-skunk-1db.notion.site/assignment4-935f49b51ae04ae69c6b426bce00d773)
 * Tuan - [spring text](https://tuan-huang.notion.site/7a11d943ed4a4b66a8f56586ed53f45d)
