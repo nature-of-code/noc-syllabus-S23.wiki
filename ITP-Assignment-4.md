@@ -17,3 +17,4 @@
 * Tash - [Fencing](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Gracia - [Times Tables Cardioid Poster](https://nutritious-pumpkin-43e.notion.site/Times-Tables-Cardioid-Poster-19e5fae4da29446f88d4fb5cc3816375)
 * Bei - [fireworm](https://www.notion.so/beihu/Nature-of-code_Bei-s-week4-blog-c0c140a981724df09c02f191b73c6f56?pvs=4)
+* Gracy - [swirls & squiggles](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week4/assignment.md)
