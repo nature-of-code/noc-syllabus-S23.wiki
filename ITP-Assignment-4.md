@@ -19,4 +19,5 @@
 * Bei - [fireworm](https://www.notion.so/beihu/Nature-of-code_Bei-s-week4-blog-c0c140a981724df09c02f191b73c6f56?pvs=4)
 * Gracy - [swirls & squiggles](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week4/assignment.md)
 * Christina - [orbits](https://www.notion.so/christinacappelli/Orbits-8b20d168356e4080b23aa01c4a040d34)
+* Rui - [Spin](https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402?pvs=4)
 
