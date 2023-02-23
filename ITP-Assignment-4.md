@@ -20,4 +20,5 @@
 * Gracy - [swirls & squiggles](https://github.com/gracywhelihan/Nature-of-Code/blob/main/week4/assignment.md)
 * Christina - [orbits](https://www.notion.so/christinacappelli/Orbits-8b20d168356e4080b23aa01c4a040d34)
 * Rui - [Spin](https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402?pvs=4)
+* Yan - [angular bg](https://ssyan.notion.site/Week-4-Oscillation-22cd37b8abcc42c886528c7453227f40)
 
