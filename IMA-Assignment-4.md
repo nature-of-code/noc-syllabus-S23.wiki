@@ -19,7 +19,7 @@
 * Ruh - [Girl with Balloon❣️(Under Week 4)](https://iron-detective-78f.notion.site/Nature-of-Code-Homeworks-665c6abf98874738b628e813cd7d2594)
 * Hershey - [FlexiGoo Spherule](https://www.notion.so/Week-4-Oscillator-4b623e500a8a46059cde3a215a5ddcbe?pvs=4)
 * Andie - [Slinky!](https://picayune-splash-e49.notion.site/Assignment-4-Slinky-bd49ecc243a64d699bcfb80f2f8465a0)
-* Mickey -
+* Mickey - [Audio Visualizer](https://wp.nyu.edu/mickey/2023/02/22/oscillating-motion/)
 * Watson -[Happy New Year!](https://www.notion.so/Happy-New-Year-1ca53162451947298f06c564d229a063)
 * Drew - [Cannon Commander](https://wp.nyu.edu/drew/cannon-commander/)
 * Brian - [Dot Game, Planet orbit, spring](https://nature-of-code-blog.webflow.io/assignment-pages/assignment-4)
