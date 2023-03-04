@@ -3,15 +3,13 @@
 * [Assignment 2](IMA-Assignment-2) - vectors
 * [Assignment 3](IMA-Assignment-3) - forces
 * [Assignment 4](IMA-Assignment-4) - oscillation
+* [Simulation Project](IMA-Simulation-Project) - simulation
 
 ## ITP
 * [Assignment 1](ITP-Assignment-1) - random
 * [Assignment 2](ITP-Assignment-2) - vectors
 * [Assignment 3](ITP-Assignment-3) - forces
-* [Assignment 4](ITP-Assignment-4) - oscillation
+* [Simulation Project](ITP-Simulation-Project) - simulation
 
-
-## IMA Wed Flow Field
-* https://editor.p5js.org/noc_spring23/sketches/MDtGaCqRG
 
 
