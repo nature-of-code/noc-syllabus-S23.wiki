@@ -3,13 +3,13 @@
 * [Assignment 2](IMA-Assignment-2) - vectors
 * [Assignment 3](IMA-Assignment-3) - forces
 * [Assignment 4](IMA-Assignment-4) - oscillation
-* [Simulation Project](IMA-Simulation-Project) - simulation
+* [Simulation Project](IMA-Simulation-Project)
 
 ## ITP
 * [Assignment 1](ITP-Assignment-1) - random
 * [Assignment 2](ITP-Assignment-2) - vectors
 * [Assignment 3](ITP-Assignment-3) - forces
-* [Simulation Project](ITP-Simulation-Project) - simulation
+* [Simulation Project](ITP-Simulation-Project)
 
 
 
