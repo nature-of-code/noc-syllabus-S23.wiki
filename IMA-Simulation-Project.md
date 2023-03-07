@@ -1,7 +1,26 @@
-## Guidelines
+## Documentation Links
 
-https://github.com/nature-of-code/noc-syllabus-S23/blob/main/projects/simulation/README.md
+### [Guidelines](https://github.com/nature-of-code/noc-syllabus-S23/blob/main/projects/simulation/README.md)
 
-## Post your documentation
+I've randomized your names below for a presentation order. Feel free to move yourself around if you prefer to present earlier or later in the class.
 
 * Name - [Project Title](project url)
+* June -
+* Vivianne -
+* Mickey -
+* Brian -
+* Carolina -
+* Emily -
+* Edward -
+* Sasha -
+* Ruh -
+* _BREAK_
+* Jocelyn -
+* Jack -
+* Cindy -
+* Chunyi -
+* Robin -
+* Andie -
+* Watson -
+* Drew -
+* Hershey -
