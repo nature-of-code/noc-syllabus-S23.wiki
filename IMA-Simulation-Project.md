@@ -21,4 +21,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Andie -
 * Watson -
 * Drew -
-* Hershey -
+* Hershey - [Koi Klash](https://www.notion.so/Simulation-Koi-Klash-e84aeef8b4bb4a7ab5a91ae9d23773c2?pvs=4)
