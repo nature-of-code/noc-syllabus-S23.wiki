@@ -8,7 +8,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Mickey - [Tree Clock: The Tree-mendous Transformations](https://wp.nyu.edu/mickey/2023/03/08/simulation-project/)
 * Brian -
 * Carolina - [Rosie](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-six)
-* Emily -
+* Emily - [Restless Meal worms](https://woolen-cod-e37.notion.site/Wk-6-restless-meal-worms-f579b93a7fb7401b9b85f36d21bc1638)
 * Edward -
 * Sasha - [Thunderstorm](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Ruh -
