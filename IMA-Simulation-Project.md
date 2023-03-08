@@ -18,7 +18,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Cindy -
 * Chunyi -
 * Robin -
-* Andie -
+* Andie - [Water Game - still working on it] (https://picayune-splash-e49.notion.site/Simulation-Project-Water-Game-635555caf3784119bb662a8da649e4fa)
 * Watson -
 * Drew -
 * Hershey - [Koi Klash](https://www.notion.so/Simulation-Koi-Klash-e84aeef8b4bb4a7ab5a91ae9d23773c2?pvs=4)
