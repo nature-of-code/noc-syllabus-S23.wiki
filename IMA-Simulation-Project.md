@@ -13,7 +13,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Sasha -
 * Ruh -
 * _BREAK_
-* Jocelyn -
+* Jocelyn -[A Proustian Moment](https://www.notion.so/Midterm-Project-612a761327dc4ab8bc4413f771b5e21a)
 * Jack -
 * Cindy -
 * Chunyi -
