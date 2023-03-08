@@ -17,7 +17,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Jack -
 * Cindy -
 * Chunyi -
-* Robin -
+* Robin -[Sound, Pose and Wave]（https://wp.nyu.edu/robinxie/2023/03/08/noc_week6_midterm/）
 * Andie - [Water Game - still working on it](https://picayune-splash-e49.notion.site/Simulation-Project-Water-Game-635555caf3784119bb662a8da649e4fa)
 * Watson -[The microscopic & the gigantic ](https://www.notion.so/Simulation-Project-a60133bed5f646d19fbefddec34c6d93)
 * Drew -
