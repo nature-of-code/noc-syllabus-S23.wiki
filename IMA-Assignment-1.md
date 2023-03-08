@@ -30,3 +30,4 @@
 * Drew Brown - [Wheat Grower](https://wp.nyu.edu/drew/grow-your-own-wheat-field/)
 * Mickey Oh - [p5 Patient Monitor](https://wp.nyu.edu/mickey/2023/01/31/random-walker/)
 * Brian Kang: [Fireflies](https://nature-of-code-blog.webflow.io/assignment-1)
+* Jocelyn Wang: [assignment1](https://quiver-headline-45c.notion.site/First-Assignment-e0032450ca974a77aa04423b748a567c)
