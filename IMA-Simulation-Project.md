@@ -15,7 +15,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * _BREAK_
 * Jocelyn -[A Proustian Moment](https://www.notion.so/Midterm-Project-612a761327dc4ab8bc4413f771b5e21a)
 * Jack -
-* Cindy -
+* Cindy -[Fuzzy on the Sea](https://www.notion.so/Simulation-Project-e4ba5cd1c8d5429abd2f00b70f461a2f)
 * Chunyi -
 * Robin - [Sound, Pose and Wave](https://wp.nyu.edu/robinxie/2023/03/08/noc_week6_midterm/)
 * Andie - [I bet you are a Gen Alpha kid if you don't know this minigame](https://picayune-splash-e49.notion.site/Simulation-Project-Water-Game-635555caf3784119bb662a8da649e4fa)
