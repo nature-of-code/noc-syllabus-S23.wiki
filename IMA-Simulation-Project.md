@@ -7,7 +7,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Vivianne -
 * Mickey -
 * Brian -
-* Carolina -
+* Carolina - [Rosie](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-six)
 * Emily -
 * Edward -
 * Sasha -
