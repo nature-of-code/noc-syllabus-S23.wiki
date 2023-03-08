@@ -10,7 +10,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Carolina - [Rosie](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-six)
 * Emily -
 * Edward -
-* Sasha -
+* Sasha - [Thunderstorm](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Ruh -
 * _BREAK_
 * Jocelyn -[A Proustian Moment](https://www.notion.so/Midterm-Project-612a761327dc4ab8bc4413f771b5e21a)
