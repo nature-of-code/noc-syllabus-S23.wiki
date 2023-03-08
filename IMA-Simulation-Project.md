@@ -3,7 +3,7 @@
 Here are the **[project documentation and presentation guidelines](https://github.com/nature-of-code/noc-syllabus-S23/blob/main/projects/simulation/README.md)**. I've randomized your names below for a presentation order. Feel free to move yourself around if you prefer to present earlier or later in the class.
 
 * Name - [Project Title](project url)
-* June -
+* June - [Soft Environment & Dynamic Desire](https://quixotic-mandible-495.notion.site/NOC-5-Simulation-Project-98e0acc386bd4fc2ac4da2165512d409)
 * Vivianne -
 * Mickey -
 * Brian -
