@@ -14,7 +14,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Ruh -
 * _BREAK_
 * Jocelyn -[A Proustian Moment](https://www.notion.so/Midterm-Project-612a761327dc4ab8bc4413f771b5e21a)
-* Jack -
+* Jack - [mechanics playground](https://www.notion.so/bramasole030206/Simulation-ac142b31856242b28ddf3699ea0fd155?pvs=4)
 * Cindy -
 * Chunyi -
 * Robin - [Sound, Pose and Wave](https://wp.nyu.edu/robinxie/2023/03/08/noc_week6_midterm/)
