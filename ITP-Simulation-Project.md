@@ -16,7 +16,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Yu - [some sketches](https://flat-skunk-1db.notion.site/mySketches-4a62dba7c24b4946aff0a50d992cd104)
 * Ziwei -[Dust beats](https://artistjzw.wixsite.com/jiziwei-at-itp/dust-beat)
 * Sarah - [Double pendulum](https://www.sarahelix.com/itpprojectblog/natureofcode-midsemesterexercise)
-* Addison -
+* Addison - [Slimeulation Project](https://itpandmeaddisonworthington.wordpress.com/2023/03/09/nature-of-codeslimeulation-project/)
 * Lenin - [Primordial Ball Pit](https://lenino.notion.site/Nature-of-code-Assignments-fd73d6db68144912b67f4fc0b1e466fe)
 * Zeshu -[Swing](https://zeshuzhu.com/the-nature-of-code/#midterm)
 * Christina -[particles](https://editor.p5js.org/christinacappelli/sketches/DUs9LGWAb)
