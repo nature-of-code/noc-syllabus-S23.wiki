@@ -6,7 +6,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Ijon - [Fireflies](https://artistic-latency-432.notion.site/NoC-w5-6-Fireflies-befd8d9869d2415ea039886d2207acdc)
 * Tuan - [Text Simulation](https://tuan-huang.notion.site/simulation-project-07cc0764c8554c93beeafa747e4646d0)
 * Tash - [Cascading cloth](https://www.tatianatrebisacci.com/blog/nature-of-code)
-* Yan -
+* Yan - [liquid glass](https://ssyan.notion.site/Week-6-Simulation-d1cb549c820840ad93c484bdf4cf36b6)
 * Rui -
 * Gabe -
 * Gracia - [::::::::::::::::::”:::::::::::::::7](https://nutritious-pumpkin-43e.notion.site/7-b11179c3b4cb4ac28b67ee576c6c9ad8)
