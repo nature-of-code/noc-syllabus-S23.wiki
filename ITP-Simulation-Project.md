@@ -4,7 +4,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 
 * Name - [Project Title](project url)
 * Ijon - [Fireflies](https://artistic-latency-432.notion.site/NoC-w5-6-Fireflies-befd8d9869d2415ea039886d2207acdc)
-* Tuan -
+* Tuan - [Text Simulation](https://tuan-huang.notion.site/simulation-project-07cc0764c8554c93beeafa747e4646d0)
 * Tash - [Cascading cloth](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Yan -
 * Rui -
