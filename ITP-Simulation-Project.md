@@ -17,7 +17,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Ziwei -[Dust beats](https://artistjzw.wixsite.com/jiziwei-at-itp/dust-beat)
 * Sarah - [Double pendulum](https://www.sarahelix.com/itpprojectblog/natureofcode-midsemesterexercise)
 * Addison -
-* Lenin -
+* Lenin - [Primordial Ball Pit](https://lenino.notion.site/Nature-of-code-Assignments-fd73d6db68144912b67f4fc0b1e466fe)
 * Zeshu -
 * Christina -
 * Yeseul -
