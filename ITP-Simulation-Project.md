@@ -12,7 +12,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Gracia - [::::::::::::::::::”:::::::::::::::7](https://nutritious-pumpkin-43e.notion.site/7-b11179c3b4cb4ac28b67ee576c6c9ad8)
 * Gracy -
 * Bei -
-* Shirley -
+* Shirley - [autonomous ink agents](https://observablehq.com/@sxywu/06-autonomous-ink-agents)
 * Yu -
 * Ziwei -
 * Sarah - [Double pendulum](https://www.sarahelix.com/itpprojectblog/natureofcode-midsemesterexercise)
