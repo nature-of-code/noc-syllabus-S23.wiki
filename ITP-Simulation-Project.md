@@ -18,6 +18,6 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Sarah - [Double pendulum](https://www.sarahelix.com/itpprojectblog/natureofcode-midsemesterexercise)
 * Addison -
 * Lenin - [Primordial Ball Pit](https://lenino.notion.site/Nature-of-code-Assignments-fd73d6db68144912b67f4fc0b1e466fe)
-* Zeshu -
+* Zeshu -[Swing](https://zeshuzhu.com/the-nature-of-code/#midterm)
 * Christina -[particles](https://editor.p5js.org/christinacappelli/sketches/DUs9LGWAb)
 * Yeseul -
