@@ -20,4 +20,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Lenin - [Primordial Ball Pit](https://lenino.notion.site/Nature-of-code-Assignments-fd73d6db68144912b67f4fc0b1e466fe)
 * Zeshu -[Swing](https://zeshuzhu.com/the-nature-of-code/#midterm)
 * Christina -[particles](https://editor.p5js.org/christinacappelli/sketches/DUs9LGWAb)
-* Yeseul -
+* Yeseul - [Sound](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
