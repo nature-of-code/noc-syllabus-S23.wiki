@@ -13,7 +13,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Gracy -
 * Bei -
 * Shirley - [autonomous ink agents](https://observablehq.com/@sxywu/06-autonomous-ink-agents)
-* Yu -
+* Yu - [some sketches](https://flat-skunk-1db.notion.site/mySketches-4a62dba7c24b4946aff0a50d992cd104)
 * Ziwei -[Dust beats](https://artistjzw.wixsite.com/jiziwei-at-itp/dust-beat)
 * Sarah - [Double pendulum](https://www.sarahelix.com/itpprojectblog/natureofcode-midsemesterexercise)
 * Addison -
