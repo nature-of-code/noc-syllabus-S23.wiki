@@ -14,7 +14,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Bei -
 * Shirley - [autonomous ink agents](https://observablehq.com/@sxywu/06-autonomous-ink-agents)
 * Yu -
-* Ziwei -
+* Ziwei -[Dust beats](https://artistjzw.wixsite.com/jiziwei-at-itp/dust-beat)
 * Sarah - [Double pendulum](https://www.sarahelix.com/itpprojectblog/natureofcode-midsemesterexercise)
 * Addison -
 * Lenin -
