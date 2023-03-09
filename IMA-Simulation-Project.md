@@ -1,4 +1,4 @@
-[Starfish Embryos](https://www.notion.so/Simulation-Project-a60133bed5f646d19fbefddec34c6d93)## Documentation Links
+## Documentation Links
 
 Here are the **[project documentation and presentation guidelines](https://github.com/nature-of-code/noc-syllabus-S23/blob/main/projects/simulation/README.md)**. I've randomized your names below for a presentation order. Feel free to move yourself around if you prefer to present earlier or later in the class.
 
