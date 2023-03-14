@@ -5,7 +5,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Name - [Project Title](project url)
 * June - [Soft Environment & Dynamic Desire](https://quixotic-mandible-495.notion.site/NOC-5-Simulation-Project-98e0acc386bd4fc2ac4da2165512d409)
 * Mickey - [Tree Clock: The Tree-mendous Transformations](https://wp.nyu.edu/mickey/2023/03/08/simulation-project/)
-* Brian -
+* Brian - [Particle Life](https://nature-of-code-blog.webflow.io/assignment-pages/simulation-project)
 * Carolina - [Rosie](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-six)
 * Vivianne - [Rhythm of Ink](https://humble-rock-c7c.notion.site/Rhythm-of-Ink-ec3c58248e6f46169dc96e4a0e1d2729)
 * Emily - [Restless Meal worms](https://woolen-cod-e37.notion.site/Wk-6-restless-meal-worms-f579b93a7fb7401b9b85f36d21bc1638)
