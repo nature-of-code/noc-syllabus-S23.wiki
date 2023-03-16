@@ -10,7 +10,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Rui -
 * Gabe -
 * Gracia - [::::::::::::::::::”:::::::::::::::7](https://nutritious-pumpkin-43e.notion.site/7-b11179c3b4cb4ac28b67ee576c6c9ad8)
-* Gracy - [lil marble maze](https://github.com/gracywhelihan/Nature-of-Code/blob/main/simulationProject.md)
+* Gracy - [lil marble maze](https://github.com/gracywhelihan/Nature-of-Code/blob/main/simulation%20project/assignment.md)
 * Bei - [Letters](https://www.notion.so/beihu/Nature-of-code_Bei-s-week5-6-blog-ea09646c402a48689f25bc3aac5e9a4e?pvs=4)
 * Shirley - [autonomous ink agents](https://observablehq.com/@sxywu/06-autonomous-ink-agents)
 * Yu - [some sketches](https://flat-skunk-1db.notion.site/mySketches-4a62dba7c24b4946aff0a50d992cd104)
