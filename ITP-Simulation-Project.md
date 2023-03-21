@@ -7,7 +7,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Tuan - [Text Simulation](https://tuan-huang.notion.site/simulation-project-07cc0764c8554c93beeafa747e4646d0)
 * Tash - [Cascading cloth](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Yan - [liquid glass](https://ssyan.notion.site/Week-6-Simulation-d1cb549c820840ad93c484bdf4cf36b6)
-* Rui - [comic U](https://editor.p5js.org/poporui/full/bth8QCDqD)
+* Rui - [comic U](https://www.notion.so/popolandruii/Nature-of-Code-24811f95fb624ad1b4f1c95386455402?pvs=4)
 * Gabe -
 * Gracia - [::::::::::::::::::”:::::::::::::::7](https://nutritious-pumpkin-43e.notion.site/7-b11179c3b4cb4ac28b67ee576c6c9ad8)
 * Gracy - [lil marble maze](https://github.com/gracywhelihan/Nature-of-Code/blob/main/simulation%20project/assignment.md)
