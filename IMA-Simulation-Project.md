@@ -9,7 +9,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Carolina - [Rosie](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-six)
 * Vivianne - [Rhythm of Ink](https://humble-rock-c7c.notion.site/Rhythm-of-Ink-ec3c58248e6f46169dc96e4a0e1d2729)
 * Emily - [Restless Meal worms](https://woolen-cod-e37.notion.site/Wk-6-restless-meal-worms-f579b93a7fb7401b9b85f36d21bc1638)
-* Edward -
+* Edward - [Moths](https://happy-gazelle-f56.notion.site/Moths-3a74f1217e1344a3a2236a7c72eef69f)
 * Sasha - [Thunderstorm](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * Ruh - [Not a “Midterm” but Drawing Game](https://iron-detective-78f.notion.site/Nature-of-Code-Homeworks-665c6abf98874738b628e813cd7d2594)
 * _BREAK_
