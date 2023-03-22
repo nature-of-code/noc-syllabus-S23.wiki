@@ -1,4 +1,4 @@
-## Reminders
+[Simulation project extention](https://www.notion.so/Forces-Extended-works-b15f985ab66e4562a713f5a43f27d2d3?pvs=4)## Reminders
 
 1. Review [Module 02](https://github.com/nature-of-code/noc-syllabus-S23/tree/main/module02-forces).
 1. Fill out the survey sent via email!
@@ -24,7 +24,7 @@
 * Cindy - [Fluffy balls in rain](https://www.notion.so/HW3-Force-a53b95b6bdb440c9832d5b49a043c69a)
 * Edward - [Naked Singularities](https://happy-gazelle-f56.notion.site/Naked-Singularity-3d09a5023ff046ed96cd4999e438f405)
 * Hershey - [Foraging Amidst the Whirling Vortex](https://www.notion.so/Week-3-Force-30773fa3953a4a8c9bd5c40c84320d65?pvs=4)
-* Watson - 
+* Watson - [Simulation project extension ](https://www.notion.so/Forces-Extended-works-b15f985ab66e4562a713f5a43f27d2d3?pvs=4)
 * Robin - [Blowing Candle](https://wp.nyu.edu/robinxie/2023/02/15/nof_week3_forces/)
 * Jocelyn - [Balloon](https://natureofcode1blog.wordpress.com/2023/02/15/week-3/)
 * Carolina - [Windy Target](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-three)
