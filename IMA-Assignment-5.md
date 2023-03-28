@@ -8,3 +8,4 @@
 ### Post your work
 
 * Name - [title](url)
+* Carolina - [Sometimes a Triangle](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-seven)
