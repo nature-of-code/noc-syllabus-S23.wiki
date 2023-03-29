@@ -11,7 +11,7 @@
 * Carolina - [Sometimes a Triangle](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-seven)
 * Andie - [Sorry for the dirty code-still working on it. Slinky Again](https://picayune-splash-e49.notion.site/Slinky-Revisited-2e23cc74c8d14eafb7fbfe7380011ffc)
 * Robin - [Fake Double Helix](https://wp.nyu.edu/robinxie/2023/03/28/noc_week7_softbody/)
-* Mickey - [Soft Body Kite](https://wp.nyu.edu/mickey/2023/03/29/toxiclibs/)
+* Mickey - [Fragile Kite](https://wp.nyu.edu/mickey/2023/03/29/toxiclibs/)
 * Jack - [Punching Bag](https://bramasole030206.notion.site/Punching-Bag-86f2b11480484d9491d3ee07c0cd1c85)
 * Drew - [SPRINGS Made out of Springs](https://wp.nyu.edu/drew/springs-made-out-of-springs/)
 * Watson - [HongKong Night Market Neon](https://www.notion.so/HongKong-Night-Market-Neon-3a62dae0f416448098554e8c411533e8?pvs=4)
