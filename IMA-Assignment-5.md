@@ -21,3 +21,4 @@
 * Jocelyn - [Spring](https://www.notion.so/Soft-Body-Assignment-50a7543593724c1d9fa1a36e45e8361b?pvs=4)
 * Cindy- [Ball and Drop](https://northern-silence-4e7.notion.site/HW5-Soft-Body-1882e46337fc4f3b9758a42cd9e1673a)
 * Vivianne - [Spring Fish](https://humble-rock-c7c.notion.site/Hello-Fish-c1aff019824046dc82fd22e003089f0f)
+* Hershey - [Bouncy Cells](https://www.notion.so/Week-6-Soft-body-a48c4bade39940368a0f90c4056c7a91?pvs=4)
