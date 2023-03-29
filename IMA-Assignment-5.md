@@ -8,4 +8,6 @@
 ### Post your work
 
 * Name - [title](url)
+
 * Carolina - [Sometimes a Triangle](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-seven)
+* Andie - [Sorry for the dirty code-still working on it. Slinky Again](https://picayune-splash-e49.notion.site/Slinky-Revisited-2e23cc74c8d14eafb7fbfe7380011ffc)
