@@ -16,6 +16,7 @@
 * Drew - [SPRINGS Made out of Springs](https://wp.nyu.edu/drew/springs-made-out-of-springs/)
 * Watson - [HongKong Night Market Neon](https://www.notion.so/HongKong-Night-Market-Neon-3a62dae0f416448098554e8c411533e8?pvs=4)
 * June - [Breathing Deformer](https://quixotic-mandible-495.notion.site/NOC-6-Soft-Body-The-Breathing-Deformer-02d5278206e24eb39d4b64c2948584a7)
+* Edward - [Forbidden Donut](https://happy-gazelle-f56.notion.site/Forbidden-Donut-3073e99850f7487b8f3c3fb8a27fdc77)
 * Emily - [Jellyfish chime](https://woolen-cod-e37.notion.site/Wk-7-jellyfish-chime-031bb450a6c048398ab37e51b9e6340e)
 * Jocelyn - [Spring](https://www.notion.so/Soft-Body-Assignment-50a7543593724c1d9fa1a36e45e8361b?pvs=4)
 * Cindy- [Ball and Drop](https://northern-silence-4e7.notion.site/HW5-Soft-Body-1882e46337fc4f3b9758a42cd9e1673a)
