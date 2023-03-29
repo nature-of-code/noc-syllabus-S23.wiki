@@ -20,3 +20,4 @@
 * Emily - [Jellyfish chime](https://woolen-cod-e37.notion.site/Wk-7-jellyfish-chime-031bb450a6c048398ab37e51b9e6340e)
 * Jocelyn - [Spring](https://www.notion.so/Soft-Body-Assignment-50a7543593724c1d9fa1a36e45e8361b?pvs=4)
 * Cindy- [Ball and Drop](https://northern-silence-4e7.notion.site/HW5-Soft-Body-1882e46337fc4f3b9758a42cd9e1673a)
+* Vivianne - [hi fish](https://humble-rock-c7c.notion.site/Hello-Fish-c1aff019824046dc82fd22e003089f0f)
