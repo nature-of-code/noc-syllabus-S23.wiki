@@ -8,4 +8,4 @@
 ### Post your work
 
 * Name - [title](url)
-* Gracy - [Flailing](https://github.com/gracywhelihan/Nature-of-Code/blob/main/Soft-Bodies/Assingnment.md)
+* Gracy - [flailing](https://github.com/gracywhelihan/Nature-of-Code/blob/main/Soft-Bodies/Assingnment.md)
