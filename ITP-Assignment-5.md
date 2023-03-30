@@ -10,3 +10,4 @@
 * Name - [title](url)
 * Gracy - [flailing](https://github.com/gracywhelihan/Nature-of-Code/blob/main/Soft-Bodies/Assingnment.md)
 * Bei - [Soft Typography](https://www.notion.so/beihu/Nature-of-code_Bei-s-week8-blog-React-Typography-7934f9ff4ea04775a8ceb7dda9ae2ff7?pvs=4)
+* Tash - [(WIP) Unique squishy shape](https://www.tatianatrebisacci.com/blog/nature-of-code)
