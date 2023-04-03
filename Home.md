@@ -5,6 +5,7 @@
 * [Assignment 4](IMA-Assignment-4) - oscillation
 * [Simulation Project](IMA-Simulation-Project)
 * [Assignment 5](IMA-Assignment-5) - soft body
+* [Assignment 6](IMA-Assignment-6) - fractals and CA
 
 ## ITP
 * [Assignment 1](ITP-Assignment-1) - random
@@ -13,6 +14,7 @@
 * [Assignment 4](ITP-Assignment-4) - oscillation
 * [Simulation Project](ITP-Simulation-Project)
 * [Assignment 5](ITP-Assignment-5) - soft body
+* [Assignment 6](ITP-Assignment-6) - fractals and CA
 
 
 
