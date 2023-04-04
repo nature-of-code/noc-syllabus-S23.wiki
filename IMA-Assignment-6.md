@@ -11,3 +11,4 @@
 * Drew - [Image Filter Fun](https://wp.nyu.edu/drew/image-filter-experiments/)
 * Jack - [Life Maze](https://bramasole030206.notion.site/Life-Maze-92e4f226f12c42a6b1a249d29c75432b)
 * Carolina - [A Colorful Life](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-eight)
+* Hershey - [Diffusion & Imperfection](https://www.notion.so/Week-7-Cellular-Automata-f82b039171eb43cda70b90296e63208c?pvs=4)
