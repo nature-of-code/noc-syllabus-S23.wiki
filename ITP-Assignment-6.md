@@ -8,4 +8,4 @@
 ### Post your work
 
 * Name - [title](url)
-Christina - [dragonsCurve](https://www.notion.so/christinacappelli/L-System-Dragons-Curve-6805b7c0644a4ba08747f5ada4a6ef8d)
+* Christina - [dragonsCurve](https://www.notion.so/christinacappelli/L-System-Dragons-Curve-6805b7c0644a4ba08747f5ada4a6ef8d)
