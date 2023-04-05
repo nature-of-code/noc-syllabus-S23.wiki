@@ -22,3 +22,4 @@
 * Edward - [Just A Tree](https://happy-gazelle-f56.notion.site/Just-A-Tree-efd0539f620e4f1890ff5d602ac5450a)
 * Vivianne - [Dancing Squares](https://humble-rock-c7c.notion.site/Dancing-Squares-09c6a5ea93ba4e43a98b86724218d451)
 * Robin - [3d dots](https://wp.nyu.edu/robinxie/2023/04/04/noc_week8_cellular-automata/)
+* Cindy- [Hexagonal game of life](https://www.notion.so/HW6-Cellular-Automata-6a80a01ca13e48b59eeb278ffc2e70ce)
