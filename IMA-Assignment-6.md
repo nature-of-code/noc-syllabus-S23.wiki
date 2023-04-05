@@ -19,3 +19,4 @@
 * Brian – [Fractal(ish) Project](https://nature-of-code-blog.webflow.io/assignment-pages/fractals-project)
 * Emily - [Rhapsody](https://woolen-cod-e37.notion.site/Wk-8-Rhapsody-0a48e145d91b48afb72fab250d8677e2)
 * Chunyi - [Triple Triad](https://wp.nyu.edu/chunyiy/2023/04/05/nature-of-code-assignment-6-triple-triad/)
+* Edward - [Just A Tree](https://happy-gazelle-f56.notion.site/Just-A-Tree-efd0539f620e4f1890ff5d602ac5450a)
