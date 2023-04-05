@@ -17,3 +17,4 @@
 * June - [Water Lily Pond Timelapse](https://quixotic-mandible-495.notion.site/NOC-7-Fractals-and-Cellular-Automata-ddbebefc721d4973970cdc675dbccd69)
 * Brian – [Fractal(ish) Project](https://nature-of-code-blog.webflow.io/assignment-pages/fractals-project)
 * Emily - [Rhapsody](https://woolen-cod-e37.notion.site/Wk-8-Rhapsody-0a48e145d91b48afb72fab250d8677e2)
+* Chunyi - [Triple Triad](https://wp.nyu.edu/chunyiy/2023/04/05/nature-of-code-assignment-6-triple-triad/)
