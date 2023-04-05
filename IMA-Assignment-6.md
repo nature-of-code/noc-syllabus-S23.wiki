@@ -14,3 +14,4 @@
 * Hershey - [Diffusion & Imperfection](https://www.notion.so/Week-7-Cellular-Automata-f82b039171eb43cda70b90296e63208c?pvs=4)
 * Watson - [3D Fractal](https://www.notion.so/3D-Fractal-443a969e20e04f198b8209ce226416d3?pvs=4)
 * Mickey - [Interactive Braille Board](https://wp.nyu.edu/mickey/2023/04/05/cellular-automata/)
+* June - [Water Lily Garden Timelapse](https://quixotic-mandible-495.notion.site/NOC-7-Fractals-and-Cellular-Automata-ddbebefc721d4973970cdc675dbccd69)
