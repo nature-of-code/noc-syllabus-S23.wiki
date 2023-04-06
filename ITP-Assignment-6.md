@@ -14,3 +14,4 @@
 * Gracia - [flower tree](https://nutritious-pumpkin-43e.notion.site/Flower-Tree-8d627ee5877b4b259b1b0236ce0a862a)
 * Ziwei Ji - [cycle rotate](https://artistjzw.wixsite.com/jiziwei-at-itp/fractual)
 * Gracy - [pasta CA](https://github.com/gracywhelihan/Nature-of-Code/blob/main/Fractals-CellularAutomata/assignment.md)
+* Tuan - [zen...?](https://tuan-huang.notion.site/cellular-automata-fractal-39b49eaaafe14205abd2c6589c738775)
