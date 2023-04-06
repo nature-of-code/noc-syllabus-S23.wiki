@@ -13,3 +13,4 @@
 * Addison - [Drawtomata](https://itpandmeaddisonworthington.wordpress.com/2023/04/05/noc-cellular-automata/)
 * Gracia - [flower tree](https://nutritious-pumpkin-43e.notion.site/Flower-Tree-8d627ee5877b4b259b1b0236ce0a862a)
 * Ziwei Ji - [cycle rotate](https://artistjzw.wixsite.com/jiziwei-at-itp/fractual)
+* Gracy - [pasta CA](https://github.com/gracywhelihan/Nature-of-Code/blob/main/Fractals-CellularAutomata/assignment.md)
