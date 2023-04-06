@@ -16,3 +16,4 @@
 * Gracy - [pasta CA](https://github.com/gracywhelihan/Nature-of-Code/blob/main/Fractals-CellularAutomata/assignment.md)
 * Tuan - [mirrored fractal tree](https://tuan-huang.notion.site/cellular-automata-fractal-39b49eaaafe14205abd2c6589c738775)
 * Tash - [Fractal Feather](https://www.tatianatrebisacci.com/blog/nature-of-code)
+* Yeseul - [Crazy Fractals](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
