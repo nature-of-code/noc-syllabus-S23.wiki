@@ -15,3 +15,4 @@
 * Ziwei Ji - [cycle rotate](https://artistjzw.wixsite.com/jiziwei-at-itp/fractual)
 * Gracy - [pasta CA](https://github.com/gracywhelihan/Nature-of-Code/blob/main/Fractals-CellularAutomata/assignment.md)
 * Tuan - [mirrored fractal tree](https://tuan-huang.notion.site/cellular-automata-fractal-39b49eaaafe14205abd2c6589c738775)
+* Tash - [Fractal Feather](https://www.tatianatrebisacci.com/blog/nature-of-code)
