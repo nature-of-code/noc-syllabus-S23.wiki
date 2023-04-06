@@ -10,3 +10,4 @@
 * Name - [title](url)
 * Christina - [dragonsCurve](https://www.notion.so/christinacappelli/L-System-Dragons-Curve-6805b7c0644a4ba08747f5ada4a6ef8d)
 * Sarah - [tree](https://www.sarahelix.com/itpprojectblog/fractals)
+* Addison - [Drawtomata](https://itpandmeaddisonworthington.wordpress.com/2023/04/05/noc-cellular-automata/)
