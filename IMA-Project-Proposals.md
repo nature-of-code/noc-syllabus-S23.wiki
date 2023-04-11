@@ -9,7 +9,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Vivianne -
 * Andie -
 * Emily -
-* Robin -
+* Robin - [Constellation](https://wp.nyu.edu/robinxie/2023/04/11/noc_final_proposal/)
 * Cindy -
 * Drew -
 * Hershey -
