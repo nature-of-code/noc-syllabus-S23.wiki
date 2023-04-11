@@ -15,7 +15,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Hershey -
 * Mickey -
 * Edward -
-* Carolina -
+* Carolina - [Desk Playground](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-nine)
 * Sasha -
 * June -
 * Ruh -
