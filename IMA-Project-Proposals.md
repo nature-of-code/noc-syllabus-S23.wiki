@@ -19,5 +19,5 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Sasha -
 * June -
 * Ruh -
-* Jack -
+* Jack - [Ecosystem for Game](https://bramasole030206.notion.site/Ecosystem-for-Game-ff04d67f7f01429f98109c3dba35afd8)
 * Chunyi -
