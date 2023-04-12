@@ -7,7 +7,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Watson -
 * Brian -
 * Vivianne -
-* Andie -
+* Andie - [Simple Toyz Collection](https://picayune-splash-e49.notion.site/Proposal-When-we-were-happy-with-most-simple-toys-ae444791de3b4f1a8b596792736dcdc4)
 * Emily -
 * Robin - [Constellation](https://wp.nyu.edu/robinxie/2023/04/11/noc_final_proposal/)
 * Cindy - [Prisoner Dilemma](https://www.notion.so/Final-Project-Proposal-3332b8c2f92b4ebfa866491ef3a0a4a6)
