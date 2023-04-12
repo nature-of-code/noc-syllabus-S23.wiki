@@ -12,7 +12,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Robin - [Constellation](https://wp.nyu.edu/robinxie/2023/04/11/noc_final_proposal/)
 * Cindy - [Prisoner Dilemma](https://www.notion.so/Final-Project-Proposal-3332b8c2f92b4ebfa866491ef3a0a4a6)
 * Drew - [Photo Editing Suite](https://wp.nyu.edu/drew/final-project-proposal/)
-* Hershey -
+* Hershey - [Generation](https://www.notion.so/Final-Proposal-8979772e40124f0bae53ede755ef5d4f?pvs=4)
 * Mickey - [Interactive Fractal Tree](https://wp.nyu.edu/mickey/2023/04/12/final-project-proposal/)
 * Edward - [Animated Tree Generator](https://happy-gazelle-f56.notion.site/Final-Project-Proposal-6d6c63370add404d9401dab725c6f9a3)
 * Carolina - [Desk Playground](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-nine)
