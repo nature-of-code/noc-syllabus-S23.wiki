@@ -3,7 +3,7 @@
 Here are the **[Final Project proposal guidelines](https://github.com/nature-of-code/noc-syllabus-S23/tree/main/projects/final#final-project-proposal-due-april-1213)**. We will break into groups of 3-4 and spend 15-20 minutes sharing ideas and providing feedback. 
 
 * Name - [Project Title](project url)
-* Jocelyn -
+* Jocelyn -[Data Broker App](https://www.notion.so/Final-Project-Proposal-9937a1c2255a4048958fd2a8fba94ff4?pvs=4)
 * Watson -[A Museum of Circles](https://shine-machine-91f.notion.site/Final-project-proposal-608549c6142847629d0dc3e6778ff44a)
 * Brian -
 * Vivianne - [Murals of Dunhuang](https://humble-rock-c7c.notion.site/Final-Project-Murals-of-Dunhuang-a1331c73d8db4e4ea69d0833a699d341)
