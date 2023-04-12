@@ -11,7 +11,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Emily -
 * Robin - [Constellation](https://wp.nyu.edu/robinxie/2023/04/11/noc_final_proposal/)
 * Cindy - [Prisoner Dilemma](https://www.notion.so/Final-Project-Proposal-3332b8c2f92b4ebfa866491ef3a0a4a6)
-* Drew -
+* Drew - [Photo Editing Suite](https://wp.nyu.edu/drew/final-project-proposal/)
 * Hershey -
 * Mickey -
 * Edward -
