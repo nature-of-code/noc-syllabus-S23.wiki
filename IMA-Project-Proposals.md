@@ -14,7 +14,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Drew - [Photo Editing Suite](https://wp.nyu.edu/drew/final-project-proposal/)
 * Hershey -
 * Mickey - [Interactive Fractal Tree](https://wp.nyu.edu/mickey/2023/04/12/final-project-proposal/)
-* Edward -
+* Edward - [Animated Tree Generator](https://happy-gazelle-f56.notion.site/Final-Project-Proposal-6d6c63370add404d9401dab725c6f9a3)
 * Carolina - [Desk Playground](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/#noc-nine)
 * Sasha - [Hair Particle System - Wig](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * June - [AVR Filter](https://docs.google.com/presentation/d/1k8zzX6YufLYBXcLUNZ_Hgtx9sYCWMR5dEQ_M_1jnKGE/edit#slide=id.g22d1b3724f0_0_27)
