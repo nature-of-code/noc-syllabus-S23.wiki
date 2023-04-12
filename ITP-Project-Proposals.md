@@ -10,7 +10,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Lenin -
 * Addison -
 * Yu -
-* Tuan -
+* Tuan - [Final Project Idea](https://tuan-huang.notion.site/evolutionary-systems-generic-algorithm-6512b047efed4a189aa79f21c0ce0852)
 * Yeseul -
 * Yan -
 * Bei -
