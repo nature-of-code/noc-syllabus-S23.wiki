@@ -6,7 +6,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Jocelyn -
 * Watson -
 * Brian -
-* Vivianne -
+* Vivianne - [Murals of Dunhuang](https://humble-rock-c7c.notion.site/Final-Project-Murals-of-Dunhuang-a1331c73d8db4e4ea69d0833a699d341)
 * Andie - [Simple Toyz Collection](https://picayune-splash-e49.notion.site/Proposal-When-we-were-happy-with-most-simple-toys-ae444791de3b4f1a8b596792736dcdc4)
 * Emily -
 * Robin - [Constellation](https://wp.nyu.edu/robinxie/2023/04/11/noc_final_proposal/)
