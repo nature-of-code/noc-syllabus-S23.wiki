@@ -18,4 +18,5 @@
 * Tash - [Fractal Feather](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Yeseul - [Crazy Fractals](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
 * Bei - [Fractal and Letters](https://www.notion.so/beihu/Nature-of-code_Bei-s-week9-blog-Fractals-adf7e2a1983047ba8c2a31b71986c1c5?pvs=4)
+* Ijon - [Bubbles](https://www.notion.so/NoC-w9-Fractal-4f18f9618c6342168bcc15fd00aeaefb?pvs=4)
 
