@@ -14,7 +14,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Yeseul -
 * Yan -
 * Bei - [Final Project Ideas](https://www.notion.so/beihu/Nature-of-code_Bei_Final-Project-Ideas-d4d0bdcdc8a043cca1102d90ccac7e21?pvs=4)
-* Tash -
+* Tash - [Generating LoFi Web Artworks](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Ziwei - [Re-Landscape](https://www.notion.so/Final-Project-Idea-NOC-57ad1712e56b4ad2908208acefdc186d?pvs=4)
 * Rui -
 * Christina -
