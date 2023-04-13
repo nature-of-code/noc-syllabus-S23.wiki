@@ -15,7 +15,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Yan -
 * Bei - [Final Project Ideas](https://www.notion.so/beihu/Nature-of-code_Bei_Final-Project-Ideas-d4d0bdcdc8a043cca1102d90ccac7e21?pvs=4)
 * Tash -
-* Ziwei -
+* Ziwei - [Re-Landscape](https://www.notion.so/Final-Project-Idea-NOC-57ad1712e56b4ad2908208acefdc186d?pvs=4)
 * Rui -
 * Christina -
 * Ijon - [Natural Mandala](https://www.notion.so/NoC-w10-Final-Project-Proposal-a796f067c82842e793ee88b560985e15?pvs=4)
