@@ -18,7 +18,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Ziwei -
 * Rui -
 * Christina -
-* Ijon -
+* Ijon - [Natural Mandala](https://www.notion.so/NoC-w10-Final-Project-Proposal-a796f067c82842e793ee88b560985e15?pvs=4)
 * Gabe -
 * Sarah -
 
