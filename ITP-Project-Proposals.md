@@ -17,7 +17,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Tash - [Generating LoFi Web Artworks](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * Ziwei - [Re-Landscape](https://www.notion.so/Final-Project-Idea-NOC-57ad1712e56b4ad2908208acefdc186d?pvs=4)
 * Rui -
-* Christina -
+* Christina - [quorum sensing] (https://www.notion.so/christinacappelli/Final-Project-b01bd11272504745a3d45bcdbe6605eb)
 * Ijon - [Natural Mandala](https://www.notion.so/NoC-w10-Final-Project-Proposal-a796f067c82842e793ee88b560985e15?pvs=4)
 * Gabe -
 * Sarah - [final project??](https://www.sarahelix.com/itpprojectblog/finalprojectproposal)
