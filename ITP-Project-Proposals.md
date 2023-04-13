@@ -3,7 +3,7 @@
 Here are the **[Final Project proposal guidelines](https://github.com/nature-of-code/noc-syllabus-S23/tree/main/projects/final#final-project-proposal-due-april-1213)**. We will break into groups of 3-4 and spend 15-20 minutes sharing ideas and providing feedback. 
 
 * Name - [Project Title](project url)
-* Gracy -
+* Gracy - [not so sure yet](https://github.com/gracywhelihan/Nature-of-Code/blob/main/final/proposal.md)
 * Zeshu -
 * Shirley -
 * Gracia - [Flower Breeding](https://gracia-junzhu-zhang.notion.site/Final-Project-4caa4042f24046649758ee33caac1b67)
