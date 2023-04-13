@@ -8,7 +8,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Shirley -
 * Gracia - [Flower Breeding](https://gracia-junzhu-zhang.notion.site/Final-Project-4caa4042f24046649758ee33caac1b67)
 * Lenin -
-* Addison -
+* Addison - [Slimeulation Part 2: The Slimening](https://itpandmeaddisonworthington.wordpress.com/2023/04/13/noc-final-proposal/)
 * Yu -
 * Tuan - [Final Project Idea](https://tuan-huang.notion.site/evolutionary-systems-generic-algorithm-6512b047efed4a189aa79f21c0ce0852)
 * Yeseul -
