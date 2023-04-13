@@ -6,7 +6,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Gracy -
 * Zeshu -
 * Shirley -
-* Gracia -
+* Gracia - [Flower Breeding](https://nutritious-pumpkin-43e.notion.site/Final-Project-4caa4042f24046649758ee33caac1b67)
 * Lenin -
 * Addison -
 * Yu -
