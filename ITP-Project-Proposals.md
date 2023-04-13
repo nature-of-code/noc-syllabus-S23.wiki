@@ -13,7 +13,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Tuan - [Final Project Idea](https://tuan-huang.notion.site/evolutionary-systems-generic-algorithm-6512b047efed4a189aa79f21c0ce0852)
 * Yeseul -
 * Yan -
-* Bei -
+* Bei - [Final Project Ideas](https://www.notion.so/beihu/Nature-of-code_Bei_Final-Project-Ideas-d4d0bdcdc8a043cca1102d90ccac7e21?pvs=4)
 * Tash -
 * Ziwei -
 * Rui -
