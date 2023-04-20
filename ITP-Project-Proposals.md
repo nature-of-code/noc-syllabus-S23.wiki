@@ -4,7 +4,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 
 * Name - [Project Title](project url)
 * Gracy - [not so sure yet](https://github.com/gracywhelihan/Nature-of-Code/blob/main/final/proposal.md)
-* Zeshu -
+* Zeshu -[INSIDE THE BOX-FEELING THE WIND](https://zeshuzhu.com/the-nature-of-code/#final)
 * Shirley -
 * Gracia - [Flower Breeding](https://gracia-junzhu-zhang.notion.site/Final-Project-4caa4042f24046649758ee33caac1b67)
 * Lenin -
