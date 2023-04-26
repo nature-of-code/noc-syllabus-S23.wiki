@@ -4,11 +4,11 @@ This can mean something different for each project. If you are not sure how to d
 
 ### Group A Presenters: 3:40-4:50
 
-- June, Chunyi, Vivianne, Drew, Jack, Mickey, Cindy, Jocelyn, Edward
+- June, Chunyi, Vivianne, Drew, Jack, Mickey, Cindy, Jocelyn, Emily
 
 ### Group B Presenters: 5:10-6:20
 
-- Robin, Emily, Carolina, Brian, Ruh, Sasha, Watson, Hershey, Andie
+- Robin, Carolina, Brian, Ruh, Watson, Hershey, Andie, Edward, Sasha
 
 ### 6:20
 
