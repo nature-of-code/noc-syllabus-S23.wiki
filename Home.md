@@ -7,6 +7,7 @@
 * [Assignment 5](IMA-Assignment-5) - soft body
 * [Assignment 6](IMA-Assignment-6) - fractals and CA
 * [Final Project Proposals](IMA-Project-Proposals)
+* [Final Project Testing](IMA-Project-Testing)
 
 ## ITP
 * [Assignment 1](ITP-Assignment-1) - random
