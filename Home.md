@@ -18,6 +18,7 @@
 * [Assignment 5](ITP-Assignment-5) - soft body
 * [Assignment 6](ITP-Assignment-6) - fractals and CA
 * [Final Project Proposals](ITP-Project-Proposals)
+* [Final Project Testing](ITP-Project-Testing)
 
 
 
