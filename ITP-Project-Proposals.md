@@ -11,7 +11,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Addison - [Slimeulation Part 2: The Slimening](https://itpandmeaddisonworthington.wordpress.com/2023/04/13/noc-final-proposal/)
 * Yu -
 * Tuan - [Final Project Idea](https://tuan-huang.notion.site/evolutionary-systems-generic-algorithm-6512b047efed4a189aa79f21c0ce0852)
-* Yeseul -
+* Yeseul - [Final Project Idea](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
 * Yan -
 * Bei - [Final Project Ideas](https://www.notion.so/beihu/Nature-of-code_Bei_Final-Project-Ideas-d4d0bdcdc8a043cca1102d90ccac7e21?pvs=4)
 * Tash - [Generating LoFi Web Artworks](https://www.tatianatrebisacci.com/blog/nature-of-code)
