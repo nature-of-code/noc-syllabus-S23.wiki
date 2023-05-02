@@ -1,6 +1,6 @@
 ## Final Project Documentation
 
-Final project presentations are Thursday, May 4th, during regular class time. Presentations will be approximately 6 each, plan to show your project in 3-4 minutes leaving a few minutes for questions and comments. [Documentation Guidelines](https://github.com/nature-of-code/noc-syllabus-S23/blob/main/projects/final/README.md#final-project-documentation-presentations-may-34-documentation-due-may-12) are on the final project README.
+Final project presentations are Thursday, May 4th, during regular class time. Presentations will be approximately 7 minutes each, plan to show your project in 4-5 minutes leaving a short time for questions, comments, and transition. [Documentation Guidelines](https://github.com/nature-of-code/noc-syllabus-S23/blob/main/projects/final/README.md#final-project-documentation-presentations-may-34-documentation-due-may-12) are on the final project README.
 
 ### Schedule and Documentation Links:
 
