@@ -1,0 +1,28 @@
+## Final Project Documentation
+
+Final project presentations are Thursday, May 4th, during regular class time. Presentations will be approximately 6 each, plan to show your project in 3-4 minutes leaving a few minutes for questions and comments. [Documentation Guidelines](https://github.com/nature-of-code/noc-syllabus-S23/blob/main/projects/final/README.md#final-project-documentation-presentations-may-34-documentation-due-may-12) are on the final project README.
+
+### Schedule and Documentation Links:
+
+* 3:20: Welcome! 👋
+* 3:25: Yu -
+* 3:32: Gabe -
+* 3:39: Yan -
+* 3:46: Christina -
+* 3:53: Tuan -
+* 4:00: Yeseul -
+* 4:07: Addison -
+* 4:14: Rui -
+* 4:21: Bei -
+* 4:28: **BREAK**
+* 4:45: Gracia -
+* 4:52: Zeshu -
+* 4:59: Shirley -
+* 5:06: Ziwei -
+* 5:13: Tash -
+* 5:20: Ijon -
+* 5:27: Lenin -
+* 5:34: Sarah -
+* 5:41: Gracy -
+
+
