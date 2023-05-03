@@ -6,7 +6,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 
 * 3:40: Welcome! 👋
 * 3:45: Vivianne -
-* 3:54: Sasha - [Pink Wig] (https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
+* 3:54: Sasha - [Pink Wig](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * 4:03: Edward -
 * 4:12: Ruh - [Purrrfect Run](https://editor.p5js.org/Ruh/sketches/E_IQjZWe2)
 * 4:21: Carolina - [Oozy!](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/noc-final/)
@@ -23,4 +23,4 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 6:04: Brian -
 * 6:14: Hershey -
 * 6:22: Cindy -
-* 6:31: Jack - [Ecosystem for Game] (https://bramasole030206.notion.site/Ecosystem-for-Game-ff04d67f7f01429f98109c3dba35afd8)
+* 6:31: Jack - [Ecosystem for Game](https://bramasole030206.notion.site/Ecosystem-for-Game-ff04d67f7f01429f98109c3dba35afd8)
