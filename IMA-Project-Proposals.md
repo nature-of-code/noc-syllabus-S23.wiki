@@ -20,4 +20,4 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * June - [AVR Filter](https://docs.google.com/presentation/d/1k8zzX6YufLYBXcLUNZ_Hgtx9sYCWMR5dEQ_M_1jnKGE/edit#slide=id.g22d1b3724f0_0_27)
 * Ruh - [A game again?](https://iron-detective-78f.notion.site/Nature-of-Code-Homeworks-665c6abf98874738b628e813cd7d2594)
 * Jack - [Ecosystem for Game](https://bramasole030206.notion.site/Ecosystem-for-Game-ff04d67f7f01429f98109c3dba35afd8)
-* Chunyi -
+* Chunyi - [Ecosystem](https://docs.google.com/document/d/1Cn1JyEEEEGXZfkYz1Dw4ynT5y4ehktwDFOQo9G8oBOk/edit?usp=sharing)
