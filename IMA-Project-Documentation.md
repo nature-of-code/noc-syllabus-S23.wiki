@@ -9,7 +9,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 3:54: Sasha -
 * 4:03: Edward -
 * 4:12: Mickey -
-* 4:21: Carolina -
+* 4:21: Carolina - [Oozy!](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/noc-final/)
 * 4:30: Watson -
 * 4:39: Jocelyn -
 * 4:48: Ruh -
