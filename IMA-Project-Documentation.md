@@ -13,7 +13,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 4:30: Watson -
 * 4:39: Jocelyn -
 * 4:48: Mickey (room 404) -
-* 4:57: June (room 404) -
+* 4:57: June (room 404) - [AVR Filter](https://junebee66.github.io/avr_filter/weglAnaglyph/nova/nova.html)
 * 5:06: **BREAK**
 * 5:19: Chunyi -
 * 5:28: Robin -
