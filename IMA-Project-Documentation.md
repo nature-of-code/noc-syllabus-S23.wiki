@@ -8,7 +8,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 3:45: Vivianne -
 * 3:54: Sasha - [Pink Wig] (https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * 4:03: Edward -
-* 4:12: Ruh - [Purrrfect Run] (https://editor.p5js.org/Ruh/sketches/E_IQjZWe2)
+* 4:12: Ruh - [Purrrfect Run](https://editor.p5js.org/Ruh/sketches/E_IQjZWe2)
 * 4:21: Carolina - [Oozy!](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/noc-final/)
 * 4:30: Watson -
 * 4:39: Jocelyn -
