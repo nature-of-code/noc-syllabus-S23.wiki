@@ -20,7 +20,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 5:37: Drew - [p5 Photo](https://wp.nyu.edu/drew/p5-photo/)
 * 5:46: Andie - [#4 of Simple Toys Series - Magnet Fishing](https://picayune-splash-e49.notion.site/Simple-Toys-that-delighted-us-in-our-childhood-576bb744236e45f7ba8f912c3c13720c)
 * 5:55: Emily -
-* 6:04: Brian -
+* 6:04: Brian - [Tree Planting](https://editor.p5js.org/briankangmh/full/jGyUvEMzY) and [Bat Game](https://editor.p5js.org/briankangmh/full/jGL2qlw44)
 * 6:14: Hershey -
 * 6:22: Cindy -
 * 6:31: Jack - [Ecosystem for Game](https://bramasole030206.notion.site/Ecosystem-for-Game-ff04d67f7f01429f98109c3dba35afd8)
