@@ -18,7 +18,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 5:19: Chunyi -
 * 5:28: Robin -
 * 5:37: Drew -
-* 5:46: Andie -
+* 5:46: Andie - [#4 of Simple Toys Series - Magnet Fishing](https://picayune-splash-e49.notion.site/Simple-Toys-that-delighted-us-in-our-childhood-576bb744236e45f7ba8f912c3c13720c)
 * 5:55: Emily -
 * 6:04: Brian -
 * 6:14: June -
