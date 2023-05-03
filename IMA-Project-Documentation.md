@@ -8,12 +8,12 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 3:45: Vivianne -
 * 3:54: Sasha -
 * 4:03: Edward -
-* 4:12: Mickey -
+* 4:12: Ruh -
 * 4:21: Carolina - [Oozy!](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/noc-final/)
 * 4:30: Watson -
 * 4:39: Jocelyn -
-* 4:48: Ruh -
-* 4:57: Hershey -
+* 4:48: Mickey (room 404) -
+* 4:57: June (room 404) -
 * 5:06: **BREAK**
 * 5:19: Chunyi -
 * 5:28: Robin -
@@ -21,6 +21,6 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 5:46: Andie - [#4 of Simple Toys Series - Magnet Fishing](https://picayune-splash-e49.notion.site/Simple-Toys-that-delighted-us-in-our-childhood-576bb744236e45f7ba8f912c3c13720c)
 * 5:55: Emily -
 * 6:04: Brian -
-* 6:14: June -
+* 6:14: Hershey -
 * 6:22: Cindy -
 * 6:31: Jack -
