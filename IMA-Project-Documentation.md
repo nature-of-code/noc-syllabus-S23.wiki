@@ -23,4 +23,4 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 6:04: Brian -
 * 6:14: Hershey -
 * 6:22: Cindy -
-* 6:31: Jack -
+* 6:31: Jack - [Ecosystem for Game] (https://bramasole030206.notion.site/Ecosystem-for-Game-ff04d67f7f01429f98109c3dba35afd8)
