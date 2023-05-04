@@ -13,7 +13,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 4:00: Yeseul - [Sea Anemone](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
 * 4:07: Addison -
 * 4:14: Rui -
-* 4:21: Bei -
+* 4:21: Bei - [FractalFont](https://www.notion.so/beihu/FractalFont-Generative-Typography-56dc506197834ba58dfb8efa2d8ef2df?pvs=4)
 * 4:28: **BREAK**
 * 4:45: Gracia - [Flower Garden](https://gracia-junzhu-zhang.notion.site/Flower-Garden-7bb6675ea4c24a899b910a5ec1eb8973)
 * 4:52: Zeshu -
