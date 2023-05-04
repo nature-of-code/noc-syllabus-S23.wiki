@@ -10,7 +10,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 3:39: Yan -
 * 3:46: Christina -
 * 3:53: Tuan - [Electromagnetic Simulation](https://tuan-huang.notion.site/NOC-final-project-Magnet-TV-f3093e835df3404bb796c11754257f80)
-* 4:00: Yeseul -
+* 4:00: Yeseul - [Sea Anemone](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
 * 4:07: Addison -
 * 4:14: Rui -
 * 4:21: Bei -
