@@ -16,7 +16,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 4:21: Bei - [FractalFont](https://www.notion.so/beihu/FractalFont-Generative-Typography-56dc506197834ba58dfb8efa2d8ef2df?pvs=4)
 * 4:28: **BREAK**
 * 4:45: Gracia - [Flower Garden](https://gracia-junzhu-zhang.notion.site/Flower-Garden-7bb6675ea4c24a899b910a5ec1eb8973)
-* 4:52: Zeshu -
+* 4:52: Zeshu -[INSIDE THE BOX-FEELING THE WIND](https://zeshuzhu.com/the-nature-of-code/#final)
 * 4:59: Shirley -
 * 5:06: Ziwei -
 * 5:13: Tash - [Lofi Graphics for Web](https://www.tatianatrebisacci.com/blog/nature-of-code)
