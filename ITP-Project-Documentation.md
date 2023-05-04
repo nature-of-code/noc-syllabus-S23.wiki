@@ -5,7 +5,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 ### Schedule and Documentation Links:
 
 * 3:20: Welcome! 👋
-* 3:25: Yu -
+* 3:25: Yu - [Flock of Noise](https://flat-skunk-1db.notion.site/final-b2d568c96fcf42f1924bccd2ee90d096)
 * 3:32: Gabe -
 * 3:39: Yan -
 * 3:46: Christina -
