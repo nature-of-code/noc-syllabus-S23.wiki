@@ -19,7 +19,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 4:52: Zeshu -
 * 4:59: Shirley -
 * 5:06: Ziwei -
-* 5:13: Tash -
+* 5:13: Tash - [Lofi Graphics for Web](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * 5:20: Ijon - [Natural Mandala](https://artistic-latency-432.notion.site/Noc-w13-Final-ff748a8daf0c4ac8a087a54839d88082)
 * 5:27: Lenin -
 * 5:34: Sarah -
