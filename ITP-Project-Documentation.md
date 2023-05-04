@@ -15,7 +15,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 4:14: Rui -
 * 4:21: Bei -
 * 4:28: **BREAK**
-* 4:45: Gracia -
+* 4:45: Gracia - [Flower Garden](https://gracia-junzhu-zhang.notion.site/Flower-Garden-7bb6675ea4c24a899b910a5ec1eb8973)
 * 4:52: Zeshu -
 * 4:59: Shirley -
 * 5:06: Ziwei -
