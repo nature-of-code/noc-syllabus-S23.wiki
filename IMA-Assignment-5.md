@@ -23,3 +23,4 @@
 * Vivianne - [Spring Fish](https://humble-rock-c7c.notion.site/Hello-Fish-c1aff019824046dc82fd22e003089f0f)
 * Hershey - [Bouncy Cells](https://www.notion.so/Week-6-Soft-body-a48c4bade39940368a0f90c4056c7a91?pvs=4)
 * Chunyi - [Ditto](https://wp.nyu.edu/chunyiy/2023/03/29/nature-of-code-assignment-5-ditto/)
+* Sasha - [Squid](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
