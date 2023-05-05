@@ -8,7 +8,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 3:25: Yu - [Flock of Noise](https://flat-skunk-1db.notion.site/final-b2d568c96fcf42f1924bccd2ee90d096)
 * 3:32: Gabe -
 * 3:39: Yan - [Mineral Evolution Generator](https://ssyan.notion.site/Final-Project-Mineral-Evolution-Generator-bdba122b223e43e6a4847d7f7a7dc5d5)
-* 3:46: Christina -
+* 3:46: Christina - [Bioluminescence](https://www.notion.so/christinacappelli/Final-Project-Documentation-3a56a142a3b94a2786eecc3c4b3d9c46)
 * 3:53: Tuan - [Electromagnetic Simulation](https://tuan-huang.notion.site/NOC-final-project-Magnet-TV-f3093e835df3404bb796c11754257f80)
 * 4:00: Yeseul - [Sea Anemone](https://amazing-church-a90.notion.site/The-Nature-of-Code-42b984974b5a44ff9a66f657d1929761)
 * 4:07: Addison -
