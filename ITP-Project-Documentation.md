@@ -18,7 +18,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 4:45: Gracia - [Flower Garden](https://gracia-junzhu-zhang.notion.site/Flower-Garden-7bb6675ea4c24a899b910a5ec1eb8973)
 * 4:52: Zeshu -[INSIDE THE BOX-FEELING THE WIND](https://zeshuzhu.com/the-nature-of-code/#final)
 * 4:59: Shirley -
-* 5:06: Ziwei -
+* 5:06: Ziwei -[Re-Landscape(digital)](https://polite-kicker-ad5.notion.site/Final-Project-Re-Landscape-digital-d1af314127cb4732ac66ad3df8f5e686)
 * 5:13: Tash - [Lofi Graphics for Web](https://www.tatianatrebisacci.com/blog/nature-of-code)
 * 5:20: Ijon - [Natural Mandala](https://artistic-latency-432.notion.site/Noc-w13-Final-ff748a8daf0c4ac8a087a54839d88082)
 * 5:27: Lenin -
