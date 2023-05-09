@@ -13,7 +13,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 4:30: Watson -
 * 4:39: Jocelyn -
 * 4:48: Mickey (room 404) -
-* 4:57: June (room 404) - [AVR Filter](https://junebee66.github.io/avr_filter/weglAnaglyph/nova/nova.html)
+* 4:57: June (room 404) - [AVR Filter](https://github.com/junebee66/AVR-Filter)
 * 5:06: **BREAK**
 * 5:19: Chunyi -
 * 5:28: Robin - [12 CONSTELLATIONS](https://wp.nyu.edu/robinxie/2023/05/02/noc_final_project/)
