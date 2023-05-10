@@ -5,7 +5,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 ### Schedule and Documentation Links:
 
 * 3:40: Welcome! 👋
-* 3:45: Vivianne -
+* 3:45: Vivianne - [Margin of Dispersion](https://humble-rock-c7c.notion.site/Final-Project-Margin-of-Dispersion-a1331c73d8db4e4ea69d0833a699d341)
 * 3:54: Sasha - [Pink Wig](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
 * 4:03: Edward -
 * 4:12: Ruh - [Purrrfect Run](https://editor.p5js.org/Ruh/sketches/E_IQjZWe2)
