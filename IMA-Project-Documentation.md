@@ -11,7 +11,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 4:12: Ruh - [Purrrfect Run](https://editor.p5js.org/Ruh/sketches/E_IQjZWe2)
 * 4:21: Carolina - [Oozy!](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/noc-final/)
 * 4:30: Watson -
-* 4:39: Jocelyn -
+* 4:39: Jocelyn -[Data Broker](https://quiver-headline-45c.notion.site/Final-Project-Documentation-08255185201b4a00811df524e56a6e1f)
 * 4:48: Mickey (room 404) -
 * 4:57: June (room 404) - [AVR Filter](https://github.com/junebee66/AVR-Filter)
 * 5:06: **BREAK**
