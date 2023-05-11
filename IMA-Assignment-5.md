@@ -24,3 +24,4 @@
 * Hershey - [Bouncy Cells](https://www.notion.so/Week-6-Soft-body-a48c4bade39940368a0f90c4056c7a91?pvs=4)
 * Chunyi - [Ditto](https://wp.nyu.edu/chunyiy/2023/03/29/nature-of-code-assignment-5-ditto/)
 * Sasha - [Squid](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
+* Ruh - [Newton's Cradle](https://iron-detective-78f.notion.site/Nature-of-Code-Homeworks-665c6abf98874738b628e813cd7d2594)
