@@ -25,4 +25,4 @@
 * Cindy- [Hexagonal game of life](https://www.notion.so/HW6-Cellular-Automata-6a80a01ca13e48b59eeb278ffc2e70ce)
 * Jocelyn- [Visual Exam](https://www.notion.so/Week-8-05a21ad4435c4530b78cf69ef0e18f14?pvs=4)
 * Andie- [Experiments](https://picayune-splash-e49.notion.site/Studying-Game-of-Life-01d672f502c2459cb4932fedc02742be)
-* Ruhs- [Animated Fractal Tree](https://iron-detective-78f.notion.site/Nature-of-Code-Homeworks-665c6abf98874738b628e813cd7d2594)
+* Ruh- [Animated Fractal Tree](https://iron-detective-78f.notion.site/Nature-of-Code-Homeworks-665c6abf98874738b628e813cd7d2594)
