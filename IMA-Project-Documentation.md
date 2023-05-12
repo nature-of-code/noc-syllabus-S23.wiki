@@ -22,5 +22,5 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 5:55: Emily -
 * 6:04: Brian - [Tree Planting](https://editor.p5js.org/briankangmh/full/jGyUvEMzY) and [Bat Game](https://editor.p5js.org/briankangmh/full/jGL2qlw44)
 * 6:14: Hershey - [Embracing Genetic Algorithms for Game Innovation](https://www.notion.so/NOC-Final-Documentation-b81ed3ce177e43c7aa665960f42e2edb?pvs=4)
-* 6:22: Cindy -
+* 6:22: Cindy - [Prisoner's Dilemma] (https://www.notion.so/Final-Project-Documentation-2359b46c8ab845daa8e091efc93579f8)
 * 6:31: Jack - [Ecosystem for Game](https://bramasole030206.notion.site/Ecosystem-for-Game-ff04d67f7f01429f98109c3dba35afd8)
