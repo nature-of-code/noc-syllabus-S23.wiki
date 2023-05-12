@@ -23,6 +23,6 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 5:20: Ijon - [Natural Mandala](https://artistic-latency-432.notion.site/Noc-w13-Final-ff748a8daf0c4ac8a087a54839d88082)
 * 5:27: Lenin -
 * 5:34: Sarah -
-* 5:41: Gracy -
+* 5:41: Gracy - [little guy phone game](https://github.com/gracywhelihan/Nature-of-Code/blob/main/final/Final.md)
 
 
