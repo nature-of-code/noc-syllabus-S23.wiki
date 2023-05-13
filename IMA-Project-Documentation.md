@@ -12,7 +12,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 4:21: Carolina - [Oozy!](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/noc-final/)
 * 4:30: Watson - [The Evolution](https://shine-machine-91f.notion.site/The-Evolution-d87cedd8356a43a3908e8f44abe415d3)
 * 4:39: Jocelyn -[Data Broker](https://quiver-headline-45c.notion.site/Final-Project-Documentation-08255185201b4a00811df524e56a6e1f)
-* 4:48: Mickey (room 404) - [Interactive Tree (Still in Progress)](https://wp.nyu.edu/mickey/2023/05/12/final-project/)
+* 4:48: Mickey (room 404) - [Interactive Tree](https://wp.nyu.edu/mickey/2023/05/12/final-project/)
 * 4:57: June (room 404) - [AVR Filter](https://github.com/junebee66/AVR-Filter)
 * 5:06: **BREAK**
 * 5:19: Chunyi - [Microbe Cycle](https://wp.nyu.edu/chunyiy/2023/05/12/nature-of-code-final-project/)
