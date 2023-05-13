@@ -15,7 +15,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 4:48: Mickey (room 404) -
 * 4:57: June (room 404) - [AVR Filter](https://github.com/junebee66/AVR-Filter)
 * 5:06: **BREAK**
-* 5:19: Chunyi -
+* 5:19: Chunyi - [Microbe Cycle](https://wp.nyu.edu/chunyiy/2023/05/12/nature-of-code-final-project/)
 * 5:28: Robin - [12 CONSTELLATIONS](https://wp.nyu.edu/robinxie/2023/05/02/noc_final_project/)
 * 5:37: Drew - [p5 Photo](https://wp.nyu.edu/drew/p5-photo/)
 * 5:46: Andie - [#4 of Simple Toys Series - Magnet Fishing](https://picayune-splash-e49.notion.site/Simple-Toys-that-delighted-us-in-our-childhood-576bb744236e45f7ba8f912c3c13720c)
