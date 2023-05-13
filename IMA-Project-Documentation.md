@@ -7,7 +7,7 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 3:40: Welcome! 👋
 * 3:45: Vivianne - [Margin of Dispersion](https://humble-rock-c7c.notion.site/Final-Project-Margin-of-Dispersion-a1331c73d8db4e4ea69d0833a699d341)
 * 3:54: Sasha - [Pink Wig](https://www.notion.so/Nature-of-Code-ea5bcb58120d42969d72dcffec79ac79)
-* 4:03: Edward -
+* 4:03: Edward - [Arbor Barber](https://happy-gazelle-f56.notion.site/Final-Project-Arbor-Barber-4aa185329bd94c068f1241c2538e3a62)
 * 4:12: Ruh - [Purrrfect Run](https://editor.p5js.org/Ruh/sketches/E_IQjZWe2)
 * 4:21: Carolina - [Oozy!](https://wp.nyu.edu/tischschoolofthearts-croissanf/nature-of-code/noc-final/)
 * 4:30: Watson - [The Evolution](https://shine-machine-91f.notion.site/The-Evolution-d87cedd8356a43a3908e8f44abe415d3)
