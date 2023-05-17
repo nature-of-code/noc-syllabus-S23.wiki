@@ -22,5 +22,5 @@ Final project presentations are Wednesday, May 3rd, during regular class time. P
 * 5:55: Emily - [Evolving Ending](https://woolen-cod-e37.notion.site/Final-Evolving-Ending-6bff8af7f29944199cdd62499ad331a1)
 * 6:04: Brian - [Growing Tree + Bat Game](https://nature-of-code-blog.webflow.io/assignment-pages/final-project-documentation)
 * 6:14: Hershey - [Embracing Genetic Algorithms for Game Innovation](https://www.notion.so/NOC-Final-Documentation-b81ed3ce177e43c7aa665960f42e2edb?pvs=4)
-* 6:22: Cindy - [Prisoner's Dilemma] (https://www.notion.so/Final-Project-Documentation-2359b46c8ab845daa8e091efc93579f8)
+* 6:22: Cindy - [Prisoner's Dilemma](https://www.notion.so/Final-Project-Documentation-2359b46c8ab845daa8e091efc93579f8)
 * 6:31: Jack - [Ecosystem for Game](https://bramasole030206.notion.site/Ecosystem-for-Game-ff04d67f7f01429f98109c3dba35afd8)
